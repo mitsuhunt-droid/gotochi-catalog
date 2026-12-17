@@ -858,6 +858,25 @@
   "image": "images/korilakkuma-clover.png",
   "image_source": "",
   "image_credit": ""
+},
+    
+{
+  "id": "muscat-of-alexandria",
+  "title": "Lazing around with Muscat of Alexandria",
+  "prefecture": "okayama",
+  "region": "chugoku",
+  "item": "food",
+  "type": [
+    "blister pack"
+  ],
+  "description": [
+    "This piece celebrates **Okayama** prefecture through **Muscat of Alexandria** grapes (マスカット・オブ・アレキサンドリア), a renowned fruit cultivated in the region. Okayama is particularly well known for its high-quality grapes, making this variety a fitting representation of the prefecture's agricultural specialties.",
+    "The design features **Rilakkuma** hugging a large bunch of green Muscat grapes, with several individual grapes and leaves decorating the cluster. **Kiiroitori** accompanies him, standing beside a smaller bunch of grapes.",
+    "The background card features an illustration of oversized green grape clusters and leaves against a pale blue and green backdrop, creating a fruit-inspired landscape. Its yellow surface is decorated with small polka dots, while the packaging identifies the design as exclusive to **Okayama** (岡山限定). The Japanese title **Muscat de Dararan** (マスカットでだららん) appears beneath the Rilakkuma lettering."
+  ],
+  "image": "images/muscat-of-alexandria.png",
+  "image_source": "",
+  "image_credit": ""
 }
   ]
 }
