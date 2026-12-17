@@ -840,6 +840,24 @@
   "image": "images/amaou-ichigo-3.png",
   "image_source": "",
   "image_credit": ""
+},
+{
+  "id": "korilakkuma-clover",
+  "title": "Korilakkuma with clover",
+  "prefecture": "non-limited",
+  "region": "",
+  "item": "item",
+  "type": [
+    "blister pack"
+  ],
+  "description": [
+    "This piece celebrates **clovers**, a symbol commonly associated with good luck and good fortune. The design features green clover leaves as its central motif, creating a nature-inspired theme that is reflected throughout the charm and its presentation.",
+    "The design features **Korilakkuma** holding a green clover close to her chest. A small **Kiiroitori** charm accompanies her, enclosed in a transparent circular accessory with a clover detail. The strap also features light green beads that complement the natural theme.",
+    "The background card features a cheerful landscape with rolling green hills, a blue sky with small white clouds and numerous clover illustrations. Its yellow surface is decorated with green polka dots, while the original packaging identifies the design as **Clover and Korilakkuma** (クローバーとコリラックマ)."
+  ],
+  "image": "images/korilakkuma-clover.png",
+  "image_source": "",
+  "image_credit": ""
 }
   ]
 }
