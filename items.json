@@ -786,6 +786,25 @@
   "image": "images/pineapple-2.png",
   "image_source": "",
   "image_credit": ""
+},
+    
+{
+  "id": "panda-2",
+  "title": "Lazing around with panda #2",
+  "prefecture": "tokyo",
+  "region": "kanto",
+  "item": "item",
+  "type": [
+    "carded strap"
+  ],
+  "description": [
+    "This piece celebrates **Tokyo** prefecture through its association with pandas, featured in the city's popular attractions and cultural imagery. The design incorporates bamboo, a characteristic element of the panda's natural habitat, as part of its regional theme.",
+    "The design features **Rilakkuma** holding a bamboo shoot, accompanied by a small panda sitting beside him. Both characters are positioned behind a green banner decorated with Japanese lettering and bamboo details. **Kiiroitori** also appears in the design, holding a small bamboo plant.",
+    "The original card features a light green and cream background decorated with small bamboo-inspired details. Illustrations of **Rilakkuma**, **Korilakkuma**, the panda and **Kiiroitori** appear across the upper section. A red label identifies the item as exclusive to **Tokyo** (東京), while the English title **Panda 2** appears below the Rilakkuma lettering."
+  ],
+  "image": "images/panda-2.png",
+  "image_source": "",
+  "image_credit": ""
 }
   ]
 }
