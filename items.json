@@ -822,6 +822,25 @@
   "image": "images/tomioka-silk-mill.png",
   "image_source": "",
   "image_credit": ""
+}, 
+{
+  "id": "amaou-ichigo-3",
+  "title": "Lazing around with Amaou Ichigo #3",
+  "prefecture": "fukuoka",
+  "region": "kyushu",
+  "item": "item",
+  "type": [
+    "carded strap"
+  ],
+  "description": [
+    "This piece celebrates **Fukuoka** prefecture through **Amaou strawberries** (あまおう), a famous strawberry variety developed in the region. Known for their large size, sweetness and rich flavor, Amaou strawberries are one of Fukuoka's best-known agricultural specialties.",
+    "The design features **Rilakkuma** sitting on a large red strawberry, with green leaves decorating its surface. He holds a smaller strawberry near his face, continuing the fruit-inspired theme. A small strawberry detail also appears on his head, completing the design.",
+    "The original card features illustrations of **Rilakkuma** and **Korilakkuma** sitting on strawberries, accompanied by **Kiiroitori** inside a small basket. The background has a light blue polka-dot pattern with pink and red sections, while a red label identifies the item as exclusive to **Fukuoka** (福岡限定). The English title **Amaou Ichigo de dararan 3** appears below the Rilakkuma lettering."
+  ],
+  "image": "images/amaou-ichigo-3.png",
+  "image_source": "",
+  "image_credit": ""
 }
+
   ]
 }
