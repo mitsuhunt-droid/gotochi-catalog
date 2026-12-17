@@ -877,6 +877,25 @@
   "image": "images/muscat-of-alexandria.png",
   "image_source": "",
   "image_credit": ""
+},  
+{
+  "id": "mentaiko",
+  "title": "Lazing around with mentaiko",
+  "prefecture": "fukuoka",
+  "region": "kyushu",
+  "item": "food",
+  "type": [
+    "blister pack"
+  ],
+  "description": [
+    "This piece celebrates **Fukuoka** prefecture through **Hakata Mentaiko** (博多明太子), a local specialty consisting of spicy seasoned pollock roe. Mentaiko is particularly associated with Fukuoka and is widely recognized as one of the region's best-known foods.",
+    "The design features **Rilakkuma** enjoying a mentaiko-themed dish, with a small plate of sushi and colorful toppings in front of him. **Kiiroitori** accompanies him as a separate yellow charm, adding to the food-inspired theme. The design also incorporates orange and yellow details reminiscent of the ingredients.",
+    "The background card features a large illustration of mentaiko on a plate, decorated with red, white and blue details. A vertical sign displays the Japanese name **Hakata Mentaiko** (博多明太子), reinforcing the connection to the regional specialty. The packaging identifies the design as exclusive to **Fukuoka** (福岡限定)."
+  ],
+  "image": "images/mentaiko.png",
+  "image_source": "",
+  "image_credit": ""
 }
+
   ]
 }
