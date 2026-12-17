@@ -254,7 +254,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // pills
     const pills = makeElement("div", "dialog-classification");
-    const packTypes = ["blister pack", "carded strap"];
+    const packTypes = ["blister pack", "carded strap", "lobster claw", "split ring"];
     const tagList = [
       [regionNames[region], "tag-region"],
       [capitalize(item.item), "tag-item"],
