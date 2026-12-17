@@ -88,6 +88,14 @@ document.addEventListener("DOMContentLoaded", () => {
     kyushu: "Kyūshū & Okinawa"
   };
 
+  // pieces that aren't tied to a prefecture
+  const NON_LIMITED = "non-limited";
+  prefectureNames[NON_LIMITED] = "Non-limited";
+
+  function prefectureOf(item) {
+    return item.prefecture || NON_LIMITED;
+  }
+
   function getRegion(prefecture) {
     for (const [region, prefectures] of Object.entries(regions)) {
       if (prefectures.includes(prefecture)) {
@@ -134,7 +142,12 @@ document.addEventListener("DOMContentLoaded", () => {
     defaultOption.textContent = "All prefectures";
     prefectureFilter.appendChild(defaultOption);
 
-    const sorted = [...prefectures].sort((a, b) =>
+    const nonLimitedOption = document.createElement("option");
+    nonLimitedOption.value = NON_LIMITED;
+    nonLimitedOption.textContent = prefectureNames[NON_LIMITED];
+    prefectureFilter.appendChild(nonLimitedOption);
+
+    const sorted = [...prefectures].filter(p => p !== NON_LIMITED).sort((a, b) =>
       (prefectureNames[a] || a).localeCompare(prefectureNames[b] || b)
     );
 
@@ -190,7 +203,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const location = makeElement(
       "p",
       "item-location",
-      prefectureNames[item.prefecture] || capitalize(item.prefecture)
+      prefectureNames[prefectureOf(item)] || capitalize(prefectureOf(item))
     );
 
     const title = makeElement("h3", "item-title", item.title);
@@ -231,8 +244,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function openItem(item) {
     dialogContent.replaceChildren();
-    const region = getRegion(item.prefecture);
-    const prefName = prefectureNames[item.prefecture] || capitalize(item.prefecture);
+    const isNonLimited = prefectureOf(item) === NON_LIMITED;
+    const region = getRegion(prefectureOf(item));
+    const prefName = prefectureNames[prefectureOf(item)] || capitalize(prefectureOf(item));
 
     // framed image
     const frame = makeElement("div", "dialog-frame");
@@ -249,14 +263,14 @@ document.addEventListener("DOMContentLoaded", () => {
     dialogContent.appendChild(frame);
 
     dialogContent.appendChild(makeElement("h2", "dialog-title", item.title));
-    dialogContent.appendChild(makeElement("p", "dialog-location", `📍 ${prefName}, Japan`));
+    dialogContent.appendChild(makeElement("p", "dialog-location", isNonLimited ? "📍 Not limited to a prefecture" : `📍 ${prefName}, Japan`));
     if (item.price) dialogContent.appendChild(makeElement("p", "dialog-price", item.price));
 
     // pills
     const pills = makeElement("div", "dialog-classification");
     const packTypes = ["blister pack", "carded strap", "lobster claw", "split ring"];
     const tagList = [
-      [regionNames[region], "tag-region"],
+      [isNonLimited ? prefName : regionNames[region], "tag-region"],
       [capitalize(item.item), "tag-item"],
       ...(Array.isArray(item.type) ? item.type : []).map(t => [capitalize(t), packTypes.includes(t) ? "tag-pack" : "tag-other"])
     ];
@@ -328,6 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const searchableContent = normalize([
         item.title,
         item.prefecture,
+        prefectureNames[prefectureOf(item)],
         item.region,
         item.item,
         ...(item.type || []),
@@ -335,7 +350,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ].join(" ").replace(/\*\*/g, ""));
 
       const matchesSearch = !query || searchableContent.includes(query);
-      const matchesPrefecture = !selectedPrefecture || item.prefecture === selectedPrefecture;
+      const matchesPrefecture = !selectedPrefecture || prefectureOf(item) === selectedPrefecture;
       const matchesItem = !selectedItem || item.item === selectedItem;
       const matchesType = !selectedType || (item.type || []).includes(selectedType);
 
