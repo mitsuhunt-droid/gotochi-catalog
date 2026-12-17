@@ -792,7 +792,7 @@
   "title": "Lazing around with panda #2",
   "prefecture": "tokyo",
   "region": "kanto",
-  "item": "item",
+  "item": "animal",
   "type": [
     "carded strap"
   ],
@@ -810,7 +810,7 @@
   "title": "Lazing around at Tomioka Silk Mill",
   "prefecture": "gunma",
   "region": "kanto",
-  "item": "item",
+  "item": "structure",
   "type": [
     "carded strap"
   ],
@@ -828,7 +828,7 @@
   "title": "Lazing around with Amaou Ichigo #3",
   "prefecture": "fukuoka",
   "region": "kyushu",
-  "item": "item",
+  "item": "food",
   "type": [
     "carded strap"
   ],
@@ -841,6 +841,5 @@
   "image_source": "",
   "image_credit": ""
 }
-
   ]
 }
