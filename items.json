@@ -990,6 +990,98 @@
       "image": "images/cherry-2-carded.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "sarubobo-1",
+      "title": "lazing around with sarubobo",
+      "prefecture": "gifu",
+      "region": "chubu",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "carded strap",
+          "id": "sarubobo-carded"
+        }
+      ],
+      "description": [
+        "this piece celebrates **hida** (飛騨), featuring the **sarubobo**, a traditional japanese amulet shaped like a red faceless doll. it highlights the doll’s significance as a symbol of good luck, happy homes, and protection, deeply rooted in the local culture of **gifu** prefecture.",
+        "the design features rilakkuma hugging a large red **sarubobo** doll, which wears a black vest with **“hida”** (飛騨) written on the front. he is positioned as if he is cozying up to the lucky charm. the background art depicts the traditional **gassho-zukuri** farmhouses of **shirakawa-go**, a famous unesco world heritage site in the region. it shows the steep thatched roofs against a backdrop of snow-capped mountains and a clear sky, capturing the nostalgic and rustic beauty of the **hida** countryside."
+      ],
+      "image": "images/sarubobo-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "dadacha-mame-1",
+      "title": "lazing around with dadacha-mame",
+      "prefecture": "yamagata",
+      "region": "tohoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "carded strap",
+          "id": "dadacha-mame-carded"
+        }
+      ],
+      "description": [
+        "this edition highlights **dadacha-mame** (だだちゃ豆), a premium edamame variety grown exclusively in the tsuruoka region of **yamagata** prefecture. known as the “king of edamame,” it is prized for its deep, nutty flavor and the distinctive brown fuzz on its pods. the name “**dadacha**” comes from a local dialect meaning “father” or “head of the household.”",
+        "the design shows rilakkuma lounging on a **bright green soy pod**, with kiiroitori clinging to a smaller one. the background illustration includes a glass of beer, referencing the popular summer custom of pairing chilled beer with freshly boiled dadacha-mame, and reflecting **yamagata’s seasonal food culture**."
+      ],
+      "image": "images/dadacha-mame-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "cherry-2",
+      "title": "lazing around with cherry #2",
+      "prefecture": "yamagata",
+      "region": "tohoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "carded strap",
+          "id": "cherry-2-carded"
+        }
+      ],
+      "description": [
+        "this piece celebrates the **sakuranbo** (さくらんぼ), or cherry, from **yamagata** prefecture. **yamagata** is japan’s top cherry producer, accounting for about 70% of the country’s total harvest. the region is particularly famous for the “sato nishiki” variety, often called the “ruby of the orchard” for its beautiful glossy red color and perfect balance of sweetness and tartness.",
+        "the design features rilakkuma hugging a pair of large, bright red cherries that have “**yamagata**” (山形) written on them. kiiroitori is by his side, playfully holding onto its own single cherry. the background art illustrates a lush cherry tree filled with ripe fruit under a clear sky, capturing the bountiful and vibrant atmosphere of **yamagata**’s orchards during the early summer harvest season."
+      ],
+      "image": "images/cherry-2.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "gyoza-2",
+      "title": "lazing around with gyoza #2",
+      "prefecture": "tochigi",
+      "region": "kanto",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "carded strap",
+          "id": "gyoza-carded"
+        }
+      ],
+      "description": [
+        "this piece celebrates **gyoza** (餃子), the pan-fried dumplings that the city of **utsunomiya** in **tochigi** proudly calls its signature dish.",
+        "the design features rilakkuma sitting on top of a golden **gyoza**, while kiiroitori clings to a second dumpling beside him. the background art shows a red shop sign reading “**gyōza**” (餃子) above a plate of freshly grilled dumplings and a small dish of dipping sauce."
+      ],
+      "image": "images/gyoza-2.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
