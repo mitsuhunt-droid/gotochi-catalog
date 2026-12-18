@@ -1917,6 +1917,23 @@
       "image": "images/korilakkuma-apple.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "akashi-octopus-2",
+      "title": "lazing around with octopus #2",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is a second variation of the **akashi-dako** (明石だこ) theme from **akashi** in **hyōgo** prefecture. local fishermen have long caught these octopus with **takotsubo** (蛸壺), clay pots lowered to the seabed where the octopus crawl inside to hide, a traditional method still closely linked to the city’s identity.",
+        "the design features rilakkuma wearing a white headband while hugging a brown **takotsubo** pot marked “**akashi**” (明石), with a bright red octopus peeking out from the top. kiiroitori joins him alongside another little octopus. the background art depicts the **akashi kaikyō bridge** (明石海峡大橋) stretching over the blue sea under a polka-dot sky."
+      ],
+      "image": "images/akashi-octopus-2.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
