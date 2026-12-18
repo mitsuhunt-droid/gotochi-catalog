@@ -864,6 +864,132 @@
       "image": "images/kurobuta-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "pearl-carded",
+      "title": "lazing around with pearl",
+      "prefecture": "mie",
+      "region": "kansai",
+      "item": "item",
+      "type": [
+        "carded strap"
+      ],
+      "description": [
+        "this compact version features the **pearl** (真珠), the treasure of **mie** prefecture. the town of **toba** in **ise-shima** is known as the birthplace of the world’s first cultured pearls, created by kōkichi mikimoto in 1893, and pearl farming is still an important part of the region’s coastal identity.",
+        "the design focuses on rilakkuma sitting inside an open blue oyster shell while hugging a shiny white **pearl**, capturing the elegant seaside charm of **mie** in a portable format."
+      ],
+      "image": "images/pearl-carded.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "oinarisan-carded",
+      "title": "lazing around at oinarisan",
+      "prefecture": "kyoto",
+      "region": "kansai",
+      "item": "structure",
+      "type": [
+        "carded strap"
+      ],
+      "description": [
+        "this compact version features **oinari-san** (お稲荷さん), the affectionate name for **fushimi inari taisha** (伏見稲荷大社) in **kyoto**. famous for the thousands of vermilion **torii** gates that wind up mount inari, the shrine is dedicated to inari, the deity of rice and prosperity, whose messengers are the **kitsune** (foxes).",
+        "the design focuses on rilakkuma wearing a white **fox mask** on his head while resting behind a bright red **torii** gate, capturing the mystical atmosphere of the shrine in a portable format."
+      ],
+      "image": "images/oinarisan-carded.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "gyoza-carded",
+      "title": "lazing around with gyoza",
+      "prefecture": "tochigi",
+      "region": "kanto",
+      "item": "food",
+      "type": [
+        "carded strap"
+      ],
+      "also_available": [
+        {
+          "label": "blister pack",
+          "id": "gyoza-2"
+        }
+      ],
+      "description": [
+        "this compact version features **utsunomiya gyoza** (宇都宮餃子) from **tochigi** prefecture. the city of **utsunomiya** is famous throughout japan as the “gyoza capital,” with hundreds of restaurants serving these pan-fried dumplings as its signature dish.",
+        "the design focuses on rilakkuma hugging a large golden **gyoza** marked with “**tochigi**” (栃木), capturing the local love for this comforting dish in a portable format."
+      ],
+      "image": "images/gyoza-carded.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "sarubobo-carded",
+      "title": "lazing around with sarubobo",
+      "prefecture": "gifu",
+      "region": "chubu",
+      "item": "item",
+      "type": [
+        "carded strap"
+      ],
+      "also_available": [
+        {
+          "label": "blister pack",
+          "id": "sarubobo-1"
+        }
+      ],
+      "description": [
+        "this compact version features the **sarubobo** (さるぼぼ), a traditional amulet from the **hida** region in **gifu** prefecture. known as a symbol of good luck and protection, these red faceless dolls are deeply rooted in local history as charms for happy homes.",
+        "the design focuses on rilakkuma hugging a large **red sarubobo** doll wearing its iconic black vest, capturing the rustic charm and cultural heritage of the **hida** countryside in a portable format."
+      ],
+      "image": "images/sarubobo-carded.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "dadacha-mame-carded",
+      "title": "lazing around with dadacha-mame",
+      "prefecture": "yamagata",
+      "region": "tohoku",
+      "item": "food",
+      "type": [
+        "carded strap"
+      ],
+      "also_available": [
+        {
+          "label": "blister pack",
+          "id": "dadacha-mame-1"
+        }
+      ],
+      "description": [
+        "this compact version features the **dadacha-mame** (だだちゃ豆), **yamagata**’s “king of edamame,” prized for its distinct sweetness and brown-fuzzed pods.",
+        "the design focuses on rilakkuma peeking from a single pod, highlighting the **regional pride** of the **tsuruoka** harvest in a portable format."
+      ],
+      "image": "images/dadacha-mame-carded.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "cherry-2-carded",
+      "title": "lazing around with cherry #2",
+      "prefecture": "yamagata",
+      "region": "tohoku",
+      "item": "food",
+      "type": [
+        "carded strap"
+      ],
+      "also_available": [
+        {
+          "label": "blister pack",
+          "id": "cherry-2"
+        }
+      ],
+      "description": [
+        "this compact version features the **sakuranbo** (さくらんぼ), or cherry, the pride of **yamagata** prefecture. known as the “ruby of the orchard,” these cherries are celebrated for their glossy red skin and delicate sweetness.",
+        "the design focuses on rilakkuma hugging a pair of **plump cherries**, capturing the essence of the early summer harvest in a charming, portable format."
+      ],
+      "image": "images/cherry-2-carded.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
