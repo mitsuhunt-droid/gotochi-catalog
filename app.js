@@ -139,7 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const defaultOption = document.createElement("option");
     defaultOption.value = "";
-    defaultOption.textContent = "All prefectures";
+    defaultOption.textContent = "all prefectures";
     prefectureFilter.appendChild(defaultOption);
 
     const nonLimitedOption = document.createElement("option");
@@ -169,57 +169,121 @@ document.addEventListener("DOMContentLoaded", () => {
     return wrap;
   }
 
-  // CREATE ITEM CARD
+  // TEXT HELPERS (tumblr-style captions)
+
+  const regionLabels = {
+    hokkaido: "hokkaidō", tohoku: "tōhoku", kanto: "kantō", chubu: "chūbu",
+    kansai: "kansai", chugoku: "chūgoku", shikoku: "shikoku", kyushu: "kyūshū"
+  };
+
+  function placeName(item) {
+    const key = prefectureOf(item);
+    if (key === NON_LIMITED) return "non-limited";
+    return `${prefectureNames[key] || key}, japan`;
+  }
+
+  function typeLine(item) {
+    const types = Array.isArray(item.type) ? item.type : [];
+    return `tp : gotochi${types.length ? ` (${types.join(" + ")})` : ""}`;
+  }
+
+  // "︵ ★.⠀⠀ title⠀//⠀place"
+  function titleLine(item) {
+    const p = makeElement("p");
+    p.append(document.createTextNode("︵ ★.⠀⠀ "));
+    p.appendChild(makeElement("b", "", item.title || ""));
+    p.append(document.createTextNode(`⠀//⠀${placeName(item)}`));
+    return p;
+  }
+
+  function captionBlock(item, className) {
+    const box = makeElement("div", className);
+    box.appendChild(makeElement("p", "", typeLine(item)));
+    box.appendChild(titleLine(item));
+    return box;
+  }
+
+  // tags: each one applies the matching filter
+  function tagLinks(item) {
+    const tags = makeElement("div", "tags");
+    const list = [];
+    if (item.item) list.push([item.item, () => setFilter(itemFilter, item.item)]);
+    const pref = prefectureOf(item);
+    list.push([pref === NON_LIMITED ? "non-limited" : (prefectureNames[pref] || pref).toLowerCase(),
+      () => setFilter(prefectureFilter, pref)]);
+    const region = getRegion(pref);
+    if (region) list.push([regionLabels[region] || region, () => setSearch(region)]);
+    (Array.isArray(item.type) ? item.type : []).forEach(t =>
+      list.push([t, () => setFilter(typeFilter, t)]));
+
+    list.forEach(([label, action]) => {
+      const a = makeElement("a", "", `#${label}`);
+      a.href = "#";
+      a.addEventListener("click", e => { e.preventDefault(); e.stopPropagation(); action(); });
+      tags.appendChild(a);
+    });
+    return tags;
+  }
+
+  function resetFilters() {
+    search.value = "";
+    prefectureFilter.value = "";
+    itemFilter.value = "";
+    typeFilter.value = "";
+  }
+
+  function afterTagClick() {
+    if (dialog.open) dialog.close();
+    applyFilters();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function setFilter(select, value) {
+    resetFilters();
+    select.value = value;
+    afterTagClick();
+  }
+
+  function setSearch(value) {
+    resetFilters();
+    search.value = value;
+    afterTagClick();
+  }
+
+  // CREATE POST
 
   function createCard(item) {
-    const button = makeElement("button", "item-card");
-    button.type = "button";
-    button.setAttribute("aria-label", `View ${item.title}`);
+    const post = makeElement("article", "posts");
 
-    const imageContainer = makeElement("div", "item-image");
-
+    const photo = makeElement("div", "post-photo");
     if (item.image) {
       const image = document.createElement("img");
       image.src = item.image;
-      image.alt = item.title || "Rilakkuma Gotochi charm";
+      image.alt = item.title || "rilakkuma gotochi";
       image.loading = "lazy";
-
-      image.addEventListener("error", () => {
-        image.remove();
-        imageContainer.appendChild(
-          placeholder("Image unavailable")
-        );
-      });
-
-      imageContainer.appendChild(image);
+      image.addEventListener("error", () => { image.replaceWith(placeholder("image unavailable")); });
+      photo.appendChild(image);
     } else {
-      imageContainer.appendChild(
-        placeholder("Image coming soon")
-      );
+      photo.appendChild(placeholder("image coming soon"));
     }
+    photo.addEventListener("click", () => openItem(item));
+    post.appendChild(photo);
 
-    const info = makeElement("div", "item-info");
+    const caption = captionBlock(item, "caption");
+    const more = makeElement("a", "read_more", "keep reading");
+    more.href = "#";
+    more.addEventListener("click", e => { e.preventDefault(); openItem(item); });
+    caption.appendChild(more);
+    post.appendChild(caption);
 
-    const location = makeElement(
-      "p",
-      "item-location",
-      prefectureNames[prefectureOf(item)] || capitalize(prefectureOf(item))
-    );
+    // hover layer, like the tumblr theme
+    const inf = makeElement("div", "inf");
+    const open = makeElement("a", "open", "keep reading");
+    open.addEventListener("click", () => openItem(item));
+    inf.append(open, tagLinks(item));
+    post.appendChild(inf);
 
-    const title = makeElement("h3", "item-title", item.title);
-
-    const category = makeElement(
-      "p",
-      "item-category",
-      capitalize(item.item)
-    );
-
-    info.append(location, title, category);
-    button.append(imageContainer, info);
-
-    button.addEventListener("click", () => openItem(item));
-
-    return button;
+    return post;
   }
 
   // **bold** support for descriptions (built with DOM nodes, never innerHTML)
@@ -232,101 +296,79 @@ document.addEventListener("DOMContentLoaded", () => {
     return frag;
   }
 
-  // CREATE ITEM DETAIL (Pawpedia-style modal)
-
-  function infoCard(label, bodyNodes, status) {
-    const card = makeElement("div", "info-card");
-    if (label) card.appendChild(makeElement("p", "info-label", label));
-    if (status) card.appendChild(makeElement("p", "info-status", status));
-    bodyNodes.forEach(n => card.appendChild(n));
-    return card;
-  }
+  // PERMALINK VIEW
 
   function openItem(item) {
     dialogContent.replaceChildren();
-    const isNonLimited = prefectureOf(item) === NON_LIMITED;
-    const region = getRegion(prefectureOf(item));
-    const prefName = prefectureNames[prefectureOf(item)] || capitalize(prefectureOf(item));
 
-    // framed image
     const frame = makeElement("div", "dialog-frame");
     if (item.image) {
       const image = document.createElement("img");
       image.className = "dialog-image";
       image.src = item.image;
-      image.alt = item.title || "Rilakkuma Gotochi charm";
-      image.addEventListener("error", () => { image.replaceWith(placeholder("Image unavailable")); });
+      image.alt = item.title || "rilakkuma gotochi";
+      image.addEventListener("error", () => { image.replaceWith(placeholder("image unavailable")); });
       frame.appendChild(image);
     } else {
-      frame.appendChild(placeholder("Image coming soon"));
+      frame.appendChild(placeholder("image coming soon"));
     }
     dialogContent.appendChild(frame);
 
-    dialogContent.appendChild(makeElement("h2", "dialog-title", item.title));
-    dialogContent.appendChild(makeElement("p", "dialog-location", isNonLimited ? "📍 Not limited to a prefecture" : `📍 ${prefName}, Japan`));
-    if (item.price) dialogContent.appendChild(makeElement("p", "dialog-price", item.price));
+    dialogContent.appendChild(captionBlock(item, "dialog-caption"));
 
-    // pills
-    const pills = makeElement("div", "dialog-classification");
-    const packTypes = ["blister pack", "carded strap", "lobster claw", "split ring"];
-    const tagList = [
-      [isNonLimited ? prefName : regionNames[region], "tag-region"],
-      [capitalize(item.item), "tag-item"],
-      ...(Array.isArray(item.type) ? item.type : []).map(t => [capitalize(t), packTypes.includes(t) ? "tag-pack" : "tag-other"])
-    ];
-    tagList.filter(t => t[0]).forEach(([label, cls]) =>
-      pills.appendChild(makeElement("span", "dialog-tag " + cls, label)));
-    dialogContent.appendChild(pills);
-
-    // about
+    // description in 〝 〞 like the tumblr posts
     const paragraphs = Array.isArray(item.description) ? item.description : (item.description ? [item.description] : []);
     if (paragraphs.length) {
-      dialogContent.appendChild(makeElement("h3", "dialog-section", "About this piece"));
-      dialogContent.appendChild(infoCard("", paragraphs.map(p => { const el = makeElement("p", "info-text"); el.appendChild(richText(p)); return el; })));
+      const quote = document.createElement("blockquote");
+      paragraphs.forEach((text, i) => {
+        const el = makeElement("p");
+        if (i === 0) el.append(document.createTextNode("〝 "));
+        el.appendChild(richText(text));
+        if (i === paragraphs.length - 1) el.append(document.createTextNode(" 〞"));
+        quote.appendChild(el);
+      });
+      dialogContent.appendChild(quote);
     }
 
-    // where to find it (optional field: where: [{label, status, text, link?}])
+    if (item.price) dialogContent.appendChild(makeElement("p", "dialog-where", item.price));
+
+    // optional field: where: [{label, status, text, link?}]
     if (Array.isArray(item.where) && item.where.length) {
-      dialogContent.appendChild(makeElement("h3", "dialog-section", "Where to find it"));
       item.where.forEach(w => {
-        const body = [];
-        if (w.text) body.push(makeElement("p", "info-text", w.text));
+        const box = makeElement("div", "dialog-where");
+        const head = makeElement("p");
+        if (w.label) head.appendChild(makeElement("b", "", w.label));
+        if (w.status) head.append(document.createTextNode(`⠀//⠀${w.status}`));
+        box.appendChild(head);
+        if (w.text) box.appendChild(makeElement("p", "", w.text));
         if (w.link) {
           const a = document.createElement("a");
           a.href = w.link; a.target = "_blank"; a.rel = "noopener noreferrer";
-          a.textContent = w.link_label || "More info";
-          body.push(a);
+          a.textContent = w.link_label || "more info";
+          box.appendChild(a);
         }
-        dialogContent.appendChild(infoCard(w.label, body, w.status));
+        dialogContent.appendChild(box);
       });
     }
 
-    // details
-    dialogContent.appendChild(makeElement("h3", "dialog-section", "Details"));
-    const grid = makeElement("dl", "detail-grid");
-    [["Prefecture", prefName], ["Region", regionNames[region]], ["Item", capitalize(item.item)],
-     ["Type", (item.type || []).map(capitalize).join(", ")]].filter(r => r[1]).forEach(([k, v]) => {
-      const box = makeElement("div", "detail-cell");
-      box.append(makeElement("dt", "", k), makeElement("dd", "", v));
-      grid.appendChild(box);
-    });
-    dialogContent.appendChild(grid);
-
-    // credit
     if (item.image_credit || item.image_source) {
-      const credit = makeElement("div", "dialog-credit");
-      if (item.image_credit) credit.textContent = `Image credit: ${item.image_credit}`;
+      const credit = makeElement("p", "dialog-credit");
+      if (item.image_credit) credit.textContent = `image credit: ${item.image_credit}`;
       if (item.image_source) {
         const link = document.createElement("a");
         link.href = item.image_source; link.target = "_blank"; link.rel = "noopener noreferrer";
-        link.textContent = " View original source";
+        link.textContent = " view original source";
         credit.appendChild(link);
       }
       dialogContent.appendChild(credit);
     }
 
-    dialog.scrollTop = 0;
+    const tags = tagLinks(item);
+    tags.classList.add("dialog-tags");
+    dialogContent.appendChild(tags);
+
     dialog.showModal();
+    dialog.scrollTop = 0;
     history.replaceState(null, "", "#" + encodeURIComponent(item.title));
   }
 
@@ -369,7 +411,7 @@ document.addEventListener("DOMContentLoaded", () => {
     grid.replaceChildren();
 
     resultCount.textContent =
-      `${items.length} ${items.length === 1 ? "gotochi" : "gotochi"} found`;
+      `${items.length} gotochi`;
 
     emptyState.hidden = items.length !== 0;
 
@@ -404,6 +446,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  // ABOUT / TYPES TOGGLES (like the tumblr header)
+  document.querySelectorAll("[data-toggle]").forEach(link => {
+    link.addEventListener("click", e => {
+      e.preventDefault();
+      const panel = document.getElementById(link.dataset.toggle);
+      if (panel) panel.hidden = !panel.hidden;
+    });
+  });
+
   // LOAD DATABASE
 
   async function loadCollection() {
@@ -436,11 +487,11 @@ document.addEventListener("DOMContentLoaded", () => {
         makeElement(
           "p",
           "loading-message",
-          "The collection could not be loaded. Please check the catalogue data."
+          "the collection could not be loaded."
         )
       );
 
-      resultCount.textContent = "Unable to load collection";
+      resultCount.textContent = "unable to load collection";
     }
   }
 
