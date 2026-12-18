@@ -1877,6 +1877,46 @@
       "image": "images/onion-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-pineapple",
+      "title": "korilakkuma with pineapple",
+      "prefecture": "okinawa",
+      "region": "kyushu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the tropical flavors of **okinawa**, japan’s southernmost prefecture, specifically highlighting the **pineapple** (パイナップル). the region’s warm, subtropical climate makes it the perfect place for cultivation, and okinawan pineapples are famous for being exceptionally sweet, juicy, and fragrant.",
+        "the design features korilakkuma sitting and hugging a large, golden pineapple while holding a small yellow pineapple ring. the background art showcases a sunny beach scene with palm trees, bright red hibiscus flowers, and a clear blue sky, capturing the vibrant and summery “island vibes” of **okinawa**."
+      ],
+      "image": "images/korilakkuma-pineapple.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-apple",
+      "title": "korilakkuma with apple",
+      "prefecture": "nagano",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "rilakkuma version",
+          "id": "apple-2"
+        }
+      ],
+      "description": [
+        "this piece is a variation of the **shinshu ringo** (信州りんご) theme from **nagano** prefecture, featuring korilakkuma. **nagano** is famous for its high-quality apples, particularly the “fuji” variety, which are celebrated for their sweetness and crisp texture grown in the region’s sunny, high-altitude orchards.",
+        "the design features korilakkuma hugging a large, bright red apple that has “**shinshu**” (信州) written on its side, decorated with a small white apple blossom. kiiroitori is by her side, playfully peeking out from a cut-out section of another apple. the background art depicts a vibrant apple orchard against the snow-capped **japanese alps**, capturing the fresh and sweet spirit of the **nagano** harvest in a lovely pink-themed package."
+      ],
+      "image": "images/korilakkuma-apple.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
