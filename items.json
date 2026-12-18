@@ -2686,6 +2686,23 @@
       "image": "images/peach-okayama-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "tanabata-carded",
+      "title": "lazing around at tanabata matsuri",
+      "prefecture": "miyagi",
+      "region": "tohoku",
+      "item": "item",
+      "type": [
+        "carded strap"
+      ],
+      "description": [
+        "this compact version features the **sendai tanabata matsuri** (仙台七夕まつり) in **miyagi** prefecture, one of japan’s most famous star festivals. every august, the shopping arcades of sendai are filled with thousands of giant, colorful paper streamers called **fukinagashi**, swaying above the crowds.",
+        "the design focuses on rilakkuma hugging a bright pink **fukinagashi** streamer with a decorated ball on top, capturing the festive summer colors of **sendai** in a portable format."
+      ],
+      "image": "images/tanabata-carded.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
