@@ -1809,6 +1809,74 @@
       "image": "images/peach-manju-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "ikameshi-1",
+      "title": "lazing around with ikameshi",
+      "prefecture": "hokkaido",
+      "region": "hokkaido",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **ikameshi** (いかめし), a famous local specialty from **hokkaidō**, specifically from the **oshima** region. it consists of squid stuffed with seasoned rice and simmered in a savory soy-based sauce, a popular snack often sold at train stations.",
+        "the design features rilakkuma hugging a large, plump piece of **ikameshi** that has been cooked to a glossy brown finish. kiiroitori accompanies him, playfully clinging to a smaller version of the stuffed squid. the background art showcases the dynamic waves of the **hokkaidō** sea with a traditional lighthouse and silhouettes of squids, capturing the rich seafood culture and coastal atmosphere of japan’s northernmost prefecture."
+      ],
+      "image": "images/ikameshi-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "sasa-kamaboko-1",
+      "title": "lazing around with sasa-kamaboko",
+      "prefecture": "miyagi",
+      "region": "tohoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **sasa-kamaboko** (笹かまぼこ), a famous regional specialty from sendai, **miyagi** prefecture. it is a leaf-shaped fish cake made from white fish paste that is molded and flame-grilled until golden brown, taking its name and shape from the “**sasa**” (bamboo leaf).",
+        "the design features rilakkuma hugging a large, toasted **sasa-kamaboko** that has the word “**sendai**” (仙台) written on it, while kiiroitori perches on top with its own miniature version. the background illustration shows a **bamboo grove**, referencing the origin of the snack’s name and its deep roots in the coastal culinary culture of **northern japan.**"
+      ],
+      "image": "images/sasa-kamaboko-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "gyutan-1",
+      "title": "lazing around with gyūtan",
+      "prefecture": "miyagi",
+      "region": "tohoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece highlights **gyūtan** (牛タン), or grilled beef tongue, which is the most famous culinary specialty of sendai, **miyagi** prefecture. the tradition began in 1948 and has since become a gourmet symbol of the region, typically served with barley rice and oxtail soup.",
+        "the design shows rilakkuma holding a small bowl of **gyūtan-don** (beef tongue rice bowl) and carrying a traditional festival banner that reads “**sendai gyūtan**” (仙台牛タン). the background illustrates the charcoal grilling process, capturing the savory atmosphere of sendai’s specialized **gyūtan** **restaurants**."
+      ],
+      "image": "images/gyutan-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "onion-1",
+      "title": "lazing around with onion",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **awaji tamanegi** (淡路たまねぎ), or awaji onion, from **awaji island** in **hyōgo** prefecture. these onions are famous throughout japan for being exceptionally sweet, tender, and juicy, thanks to the island’s unique climate and mineral-rich soil, making them a gourmet staple of the region.",
+        "the design features rilakkuma standing and hugging a large, golden-brown **onion**. kiiroitori accompanies him, playfully peeking out from inside another onion right next to him. the background art depicts the **akashi kaikyo bridge**, one of the world’s longest suspension bridges, which connects **awaji island** to the mainland, set against a warm sunset sky that reflects the golden hues of the region’s famous harvest."
+      ],
+      "image": "images/onion-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
