@@ -1513,6 +1513,23 @@
       "image": "images/shizuoka-strawberry-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "strawberry-2",
+      "title": "lazing around with strawberry #2",
+      "prefecture": "tochigi",
+      "region": "kanto",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece features the **tochigi ichigo** (栃木いちご), or tochigi strawberry. **tochigi** prefecture is famously known as the “strawberry kingdom” of japan, leading the country in production for decades. it is the birthplace of the legendary “tochiotome” variety, celebrated for its intense sweetness, large size, and deep red color.",
+        "the design features rilakkuma sitting atop a large, purple-toned strawberry that has “**tochigi**” (栃木) written on it, accented with a small white strawberry blossom. kiiroitori is tucked behind him, emerging from a smaller berry with its own floral detail. the background art illustrates a delicious strawberry parfait or bowl, capturing **tochigi**’s status as a premier destination for fruit picking and high-end fruit desserts."
+      ],
+      "image": "images/strawberry-2.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
