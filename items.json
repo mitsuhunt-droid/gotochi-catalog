@@ -1411,6 +1411,91 @@
       "image": "images/whirlpools-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "raw-chocolate-1",
+      "title": "lazing around with raw chocolate",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **nama chocolate** (生チョコ), the soft, melt-in-your-mouth chocolate made with fresh cream and dusted with cocoa powder, a sweet treat loved all over japan.",
+        "the design features rilakkuma wearing a tall chef’s hat and a red scarf while holding a plate of **chocolate squares**, and kiiroitori joins him with a cube of his own. the background art shows a cozy **chocolate shop** with a green awning."
+      ],
+      "image": "images/raw-chocolate-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "croissant-1",
+      "title": "lazing around with croissant",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **croissant** (クロワッサン), the flaky, buttery pastry that is a favorite in japan’s many bakeries.",
+        "the design features rilakkuma in a white chef’s hat hugging a large golden **croissant**, while kiiroitori carries a smaller one. the background art shows a cup of hot coffee on a red checkered tablecloth, like a slow bakery breakfast."
+      ],
+      "image": "images/croissant-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "taiyaki-1",
+      "title": "lazing around with taiyaki",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **taiyaki** (たい焼き), the fish-shaped cakes filled with sweet red bean paste, a classic japanese street snack named after the sea bream.",
+        "the design features rilakkuma wearing a white headband while lying on top of a big golden **taiyaki**, and kiiroitori holds another one beside him. the background art shows a taiyaki stall with its red “**taiyaki**” (たい焼) sign and the fish-shaped iron molds."
+      ],
+      "image": "images/taiyaki-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "cake-1",
+      "title": "lazing around with cake",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **strawberry shortcake** (ショートケーキ), japan’s favorite cake, made with soft sponge, whipped cream and fresh strawberries.",
+        "the design features rilakkuma in a white chef’s hat and red scarf holding a slice of **strawberry shortcake** on a blue plate, while kiiroitori carries his own slice. the background art shows a whole cake topped with strawberries and a mixing bowl in a cheerful kitchen."
+      ],
+      "image": "images/cake-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "pudding-1",
+      "title": "lazing around with pudding",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **purin** (プリン), the japanese custard pudding topped with sweet caramel sauce, one of the country’s most beloved desserts.",
+        "the design features rilakkuma in a white chef’s hat and red scarf holding a **purin** on a blue plate, and kiiroitori holds one of his own. the background art shows a little shop with a red “**pudding**” awning and a brick wall."
+      ],
+      "image": "images/pudding-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
