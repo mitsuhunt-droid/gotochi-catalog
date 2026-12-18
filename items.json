@@ -1133,6 +1133,74 @@
       "image": "images/shisa-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "akabeko-1",
+      "title": "lazing around with akabeko",
+      "prefecture": "fukushima",
+      "region": "tohoku",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates the **akabeko** (赤べこ), the red ox folk toy from the **aizu** region of **fukushima** prefecture. according to local legend, red oxen helped carry the timber used to build a temple in the area, and today these papier-mâché toys with their gently bobbing heads are cherished as charms for good health and protection.",
+        "the design features rilakkuma lying on his stomach across the back of a bright red **akabeko** with its classic black and white markings. the background art depicts a traditional castle surrounded by pink **cherry blossoms**, with blue mountains in the distance, capturing the springtime charm of **aizu**."
+      ],
+      "image": "images/akabeko-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "momotaro-1",
+      "title": "lazing around as momotarō",
+      "prefecture": "okayama",
+      "region": "chugoku",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates **momotarō** (桃太郎), the peach boy, one of japan’s most famous folk tales and a proud symbol of **okayama** prefecture. born from a giant peach found floating down a river, momotarō sets out to defeat the ogres of onigashima, winning over a dog, a monkey and a pheasant with his **kibi dango** (きびだんご), okayama’s famous sweet dumplings.",
+        "the design features rilakkuma dressed as momotarō, wearing a white headband with a peach emblem and holding a pouch of **kibi dango**. the background art depicts the giant peach floating down a gentle river between rocks and greenery, with momotarō’s peach banners below."
+      ],
+      "image": "images/momotaro-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "shumai-1",
+      "title": "lazing around with shūmai",
+      "prefecture": "kanagawa",
+      "region": "kanto",
+      "item": "food",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates **shūmai** (シュウマイ), the steamed dumplings that have become a famous specialty of **yokohama** in **kanagawa** prefecture. closely tied to the city’s historic chinatown, yokohama shūmai are a classic souvenir and a beloved bento for train travelers.",
+        "the design features rilakkuma wearing a traditional red and black chinese cap while holding a white **shūmai** topped with a green pea. the background art depicts one of the colorful gates of **yokohama chinatown** (横浜中華街), with shop signs lining the street below."
+      ],
+      "image": "images/shumai-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "matsuri-1",
+      "title": "lazing around at matsuri",
+      "prefecture": "tokyo",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates **matsuri** (お祭り), the lively traditional festivals of **tokyo**. from the great shrine festivals of asakusa and kanda to small neighborhood celebrations, they fill the streets with portable shrines, taiko drums and crowds dressed in happi coats.",
+        "the design features rilakkuma dressed for the festival in a twisted white headband and a festival collar, waving a round **uchiwa** fan that reads “**tokyo**” (東京). the background art shows a drum decorated with the red and black **mitsudomoe** crest, a “**matsuri**” (祭) sign and more paper fans, capturing the energetic spirit of a tokyo festival."
+      ],
+      "image": "images/matsuri-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
