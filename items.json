@@ -2818,6 +2818,60 @@
       "image": "images/himeji-castle-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "marimo-1",
+      "title": "lazing around with marimo",
+      "prefecture": "hokkaido",
+      "region": "hokkaido",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **marimo** (まりも), the rare velvety balls of green algae that grow in **lake akan** in **hokkaidō**. these slow-growing spheres are designated a special natural monument of japan and have become a beloved symbol of the region.",
+        "the design features rilakkuma sitting on top of a cluster of round green **marimo**, while kiiroitori hugs a single marimo of his own. the background art shows marimo floating in the clear blue water of the lake above a fallen tree branch."
+      ],
+      "image": "images/marimo-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "shingen-mochi-1",
+      "title": "lazing around with shingen mochi",
+      "prefecture": "yamanashi",
+      "region": "chubu",
+      "item": "food",
+      "subcategory": "pastry",
+      "edition": "collaboration",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is a special collaboration with **kikyōya** (桔梗屋), the confectioner from **yamanashi** prefecture famous for **kikyō shingen mochi** (桔梗信玄餅), soft rice cakes dusted with roasted soybean flour (kinako) and eaten with brown sugar syrup (kuromitsu).",
+        "the design features rilakkuma carrying a red package wrapped in a cloth printed with little white flowers, just like the real shingen mochi box, while kiiroitori holds an open container of mochi. the card is decorated with kikyōya’s white bellflower crest on a deep purple background."
+      ],
+      "image": "images/shingen-mochi-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-mentaiko",
+      "title": "korilakkuma with mentaiko",
+      "prefecture": "fukuoka",
+      "region": "kyushu",
+      "item": "food",
+      "subcategory": "dish",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is a korilakkuma variation of the **hakata mentaiko** (博多明太子) theme from **fukuoka** prefecture, the spicy seasoned pollock roe that is one of hakata’s best-known foods.",
+        "the design features korilakkuma hugging a large red **mentaiko** marked “**hakata**” (博多), while kiiroitori clings to a smaller one. the background art shows a red package of mentaiko and a sign that reads “**hakata mentaiko**” (博多明太子)."
+      ],
+      "image": "images/korilakkuma-mentaiko.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
