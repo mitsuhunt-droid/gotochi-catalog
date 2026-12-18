@@ -747,40 +747,6 @@
       "image_credit": ""
     },
     {
-      "id": "panda-2",
-      "title": "Lazing around with panda #2",
-      "prefecture": "tokyo",
-      "region": "kanto",
-      "item": "animal",
-      "type": [
-        "carded strap"
-      ],
-      "description": [
-        "This piece celebrates pandas, animals native to China that have become beloved around the world. The design incorporates bamboo, their characteristic food source, as part of its animal-themed concept.",
-        "The design features Rilakkuma resting on a bamboo stalk alongside a small panda. Kiiroitori accompanies them from above, completing the three-character arrangement. The bamboo also features Japanese inscriptions associated with the regional theme. it comes with an illustrated identification card attached to its braided strap. The card features the characters and a green decorative design that complements the bamboo and panda theme."
-      ],
-      "image": "images/panda-2.png",
-      "image_source": "",
-      "image_credit": ""
-    },
-    {
-      "id": "tomioka-silk-mill",
-      "title": "Lazing around at Tomioka Silk Mill",
-      "prefecture": "gunma",
-      "region": "kanto",
-      "item": "structure",
-      "type": [
-        "carded strap"
-      ],
-      "description": [
-        "This piece celebrates **Tomioka Silk Mill** (富岡製糸場), a historic industrial landmark located in **Gunma** prefecture. The mill is an important part of Japan's industrial heritage and is recognized for its contribution to the country's silk industry.",
-        "The design features a large building inspired by **Tomioka Silk Mill**, with Rilakkuma positioned directly in front of it. Only Rilakkuma's head is visible, occupying much of the foreground, while the building displays Japanese inscriptions identifying the landmark. it comes with an illustrated identification card attached to its orange braided strap. The card features the characters and a decorative design inspired by the historic site."
-      ],
-      "image": "images/tomioka-silk-mill.png",
-      "image_source": "",
-      "image_credit": ""
-    },
-    {
       "id": "amaou-ichigo-3",
       "title": "Lazing around with Amaou Ichigo #3",
       "prefecture": "fukuoka",
@@ -862,40 +828,6 @@
         "Rilakkuma is resting on top of a large red tulip, while Kiiroitori is perched on an orange one. Both characters are incorporated into the flower design, with the tulip blossoms forming the main elements of the charm. the background art depicts a colorful tulip field with flowers in several shades. A windmill stands on the right side of the scene, while a building or structure can be seen on the left, completing the floral landscape."
       ],
       "image": "images/tulip.png",
-      "image_source": "",
-      "image_credit": ""
-    },
-    {
-      "id": "sasadango",
-      "title": "Lazing around with sasadango",
-      "prefecture": "niigata",
-      "region": "chubu",
-      "item": "food",
-      "type": [
-        "carded strap"
-      ],
-      "description": [
-        "This piece celebrates **sasadango** (笹だんご), a traditional Japanese sweet particularly associated with **Niigata** prefecture. It consists of a mugwort-flavored rice dumpling filled with sweet red bean paste and wrapped in bamboo leaves, which give it its characteristic green appearance.",
-        "Rilakkuma is hugging a large sasadango wrapped in green bamboo leaves. The sweet is secured with a decorative cord, and the leaves extend around the dumpling, recreating its traditional presentation. the background art features a design inspired by the same regional specialty, highlighting the green bamboo leaves and the traditional way sasadango is wrapped. The overall composition emphasizes the distinctive appearance of this Niigata sweet."
-      ],
-      "image": "images/sasadango.png",
-      "image_source": "",
-      "image_credit": ""
-    },
-    {
-      "id": "snowboard",
-      "title": "Lazing around with snowboard",
-      "prefecture": "non-limited",
-      "region": "",
-      "item": "item",
-      "type": [
-        "carded strap"
-      ],
-      "description": [
-        "This piece celebrates **snowboarding** (スノーボード), a winter sport in which riders descend snowy slopes using a single board. It is closely associated with Japan's ski resorts and mountainous winter destinations.",
-        "Rilakkuma is sitting on a yellow and white snowboard, wearing a matching yellow knitted hat and scarf. His paws are held close to his body, and his relaxed posture gives the figure its characteristic laid-back appearance. The charm combines the snowboard with Rilakkuma's winter clothing, using matching yellow and white details to create a coordinated seasonal design. The snowboard is positioned horizontally behind him, forming the main part of the figure."
-      ],
-      "image": "images/snowboard.png",
       "image_source": "",
       "image_credit": ""
     },
