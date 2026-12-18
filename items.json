@@ -2872,6 +2872,52 @@
       "image": "images/korilakkuma-mentaiko.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "yofukashi-rilakkuma",
+      "title": "rilakkuma staying up late",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "also_available": [
+        {
+          "label": "korilakkuma version",
+          "id": "yofukashi-korilakkuma"
+        }
+      ],
+      "description": [
+        "this mascot holder belongs to a cozy **yofukashi** (夜更かし) theme, all about staying up late together. the card invites you with “**isshoni yofukashi shimasenka?**” (いっしょによふかししませんか？), meaning “won’t you stay up late with me?”",
+        "the design features rilakkuma in a blue polka-dot nightcap with matching blue slippers, holding a little pink pillow and a cookie for a midnight snack. the card shows him stretched out on a starry blanket next to glowing candles, saying “**yoru wa kore kara desu yo**” (夜はこれからですよ), “the night is just getting started.”"
+      ],
+      "image": "images/yofukashi-rilakkuma.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "yofukashi-korilakkuma",
+      "title": "korilakkuma staying up late",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "also_available": [
+        {
+          "label": "rilakkuma version",
+          "id": "yofukashi-rilakkuma"
+        }
+      ],
+      "description": [
+        "this mascot holder belongs to a cozy **yofukashi** (夜更かし) theme, all about staying up late together. the card reads “**kyō no jikan wo mō sukoshi**” (きょうのじかんをもうすこし), “just a little more of today.”",
+        "the design features korilakkuma in a pink polka-dot nightcap with pink slippers, hugging a purple star cushion marked with an “**r**.” the card shows a sleepy night in bed, with rilakkuma snacking on cookies from a pink box and kiiroitori tucked in under a bonnet."
+      ],
+      "image": "images/yofukashi-korilakkuma.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
