@@ -1792,6 +1792,23 @@
       "image": "images/takoyaki-2.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "peach-manju-1",
+      "title": "lazing around with peach manju",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by the vibrant food culture of **nankinmachi**, **kobe**’s famous chinatown, which is one of the three largest chinatowns in japan. it specifically highlights the **momo manju** (桃まんじゅう), or peach-shaped steamed bun, a popular street food symbol of longevity and good fortune often found in this historic district.",
+        "the design features rilakkuma wearing a traditional chinese-style cap while hugging a large, soft pink **peach manju**. kiiroitori accompanies him, also wearing a small matching cap and playfully holding a miniature bun. the background art depicts large peach buns and a pink sign that reads “**momo manjū**” (桃饅頭) over a warm red backdrop with soft clouds, capturing the lively and delicious atmosphere of **kobe**’s chinatown."
+      ],
+      "image": "images/peach-manju-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
