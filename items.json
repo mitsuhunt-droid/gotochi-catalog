@@ -1258,6 +1258,125 @@
       "image": "images/akashi-octopus-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "toki-no-kane-1",
+      "title": "lazing around at toki no kane",
+      "prefecture": "saitama",
+      "region": "kanto",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **bell of time** (toki no kane - 時の鐘), a historic landmark and symbol of **kawagoe** in **saitama** prefecture. it highlights this iconic wooden bell tower, which has signaled the time to the townspeople since the edo period and remains a beloved emblem of the region’s traditional “little edo” atmosphere.",
+        "the design features rilakkuma sitting comfortably in front of a miniature, dark wooden replica of the **toki no kane** tower. kiiroitori accompanies him, playfully perched on top of a traditional paper lantern (**chochin**) that has **“kawagoe”** (川越) written on it in red characters, capturing the festive and historic spirit of the city. the background art depicts the towering silhouette of the **bell of time** against a clear blue sky with soft white clouds, capturing the peaceful and timeless charm of this famous landmark."
+      ],
+      "image": "images/toki-no-kane-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "kyoto-tower-1",
+      "title": "lazing around at kyoto tower",
+      "prefecture": "kyoto",
+      "region": "kansai",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **kyoto tower** (京都タワー), an iconic landmark and the tallest structure in the historic city of **kyoto**. it highlights this modern observation tower, which was designed to resemble a japanese candle and offers a striking contrast to the city’s ancient temples and traditional wooden architecture.",
+        "the design features rilakkuma playfully hugging the slender, white and red body of the **kyoto tower**. he is positioned as if he is leaning against the tower’s observation deck. the background art depicts the **kyoto tower** standing tall against a bright blue sky with soft white clouds. the illustration also features a silhouette of a **traditional pagoda**, emphasizing the blend of modern and ancient styles that defines the region."
+      ],
+      "image": "images/kyoto-tower-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "tokyo-skytree-1",
+      "title": "lazing around at tokyo skytree",
+      "prefecture": "tokyo",
+      "region": "kanto",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **tokyo skytree** (東京スカイツリー), a broadcasting and observation tower that is a landmark of modern **tokyo**. it highlights the tower’s impressive height and its status as a symbol of the city’s technological advancement and tourism.",
+        "the design features rilakkuma playfully hanging onto the side of the **tokyo skytree** tower. the charm includes detailed levels of the tower’s structure, reaching up toward the sky. the background art depicts the **tokyo skytree** soaring into a bright blue sky with a beautiful rainbow arching behind it. it captures the cheerful and vibrant energy of the **sumida** district, representing one of the most iconic views in the city."
+      ],
+      "image": "images/tokyo-skytree-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "red-brick-warehouse-1",
+      "title": "lazing around at red brick warehouse",
+      "prefecture": "kanagawa",
+      "region": "kanto",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **yokohama** (横浜) in **kanagawa** prefecture, a major port city known for its beautiful waterfront and western-influenced architecture. it highlights the **yokohama red brick warehouse** (akarenga soko), a historic building that once served as a customs house and is now a popular cultural and shopping destination.",
+        "the design features rilakkuma standing next to a miniature **red brick building**. he is holding a small **light blue flag**, looking like a tourist exploring the bay area. kiiroitori accompanies him, playfully riding on the back of a **white seagull**, which is a common sight in this seaside city. the background art depicts a large white ship docked at the port under a soft blue sky with clouds, capturing the vibrant and maritime atmosphere of **yokohama**’s famous minato mirai district."
+      ],
+      "image": "images/red-brick-warehouse-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "torii-gate-1",
+      "title": "lazing around at torii gate",
+      "prefecture": "hiroshima",
+      "region": "chugoku",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by the world-famous **itsukushima shrine** (厳島神社) on **miyajima island** in **hiroshima** prefecture. it specifically highlights the iconic “floating” **torii** gate, which is one of japan’s most recognizable landmarks and a symbol of spiritual beauty standing amidst the sea.",
+        "the design features rilakkuma lazily lying down on top of a vibrant red **torii** gate. kiiroitori is by his side, playfully holding onto a small, colorful autumn **momiji** (maple) leaf, which represents the famous maple trees of the region. the background art depicts the grand gate surrounded by a forest of orange and yellow maple leaves during the autumn season, capturing the serene and historic atmosphere of **hiroshima**’s sacred island."
+      ],
+      "image": "images/torii-gate-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "marunouchi-station-1",
+      "title": "lazing around at marunouchi station building",
+      "prefecture": "tokyo",
+      "region": "kanto",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece commemorates the **tokyo station marunouchi building** (東京駅丸の内駅舎), a historic red-brick landmark that originally opened in 1914. designed by architect **tatsuno kingo**, this western-style building is a designated **important cultural property** and serves as the grand facade of japan’s busiest railway hub.",
+        "the design features rilakkuma wearing a classic black bowler hat, embracing a miniature replica of the station’s iconic octagonal dome. beside him, kiiroitori is dressed as a traditional station employee, complete with a whistle and a matching hat. the background art displays the grand architectural scale of the **marunouchi** side, capturing the blend of taisho-era elegance and the modern city life of **tokyo**."
+      ],
+      "image": "images/marunouchi-station-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "kaminarimon-3",
+      "title": "lazing around at kaminarimon #3",
+      "prefecture": "tokyo",
+      "region": "kanto",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece features the **kaminarimon** (雷門), or “thunder gate,” which is the outer of two large entrance gates that ultimately leads to the **senso-ji** temple in **asakusa**. known for its massive red paper lantern, it is one of the most recognizable landmarks in **tokyo** and serves as a bustling gateway to the city’s oldest temple district.",
+        "the design features rilakkuma reclining lazily on top of the tiled roof of the **kaminarimon** gate, which features the gate’s name “**kaminarimon**” (雷門) inscribed on the front. kiiroitori accompanies him, playfully clinging to a miniature version of the iconic red lantern. the background art depicts the vibrant and historic atmosphere of **asakusa**, featuring silhouettes of traditional fans and the grand gate architecture, capturing the spirit of old **edo** in the heart of the modern metropolis."
+      ],
+      "image": "images/kaminarimon-3.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
