@@ -913,6 +913,24 @@
   "image": "images/tulip.png",
   "image_source": "",
   "image_credit": ""
+},
+    {
+  "id": "sasadango",
+  "title": "Lazing around with sasadango",
+  "prefecture": "niigata",
+  "region": "chubu",
+  "item": "food",
+  "type": [
+    "blister pack"
+  ],
+  "description": [
+    "Sasadango is a traditional Japanese sweet associated with Niigata Prefecture. It consists of a sweet rice dumpling filled with red bean paste and wrapped in bamboo leaves, which give it its characteristic appearance and aroma.",
+    "Rilakkuma is depicted hugging a large sasadango wrapped in green bamboo leaves. The dumpling is tied with a decorative cord, and several leaves extend from its top and bottom.",
+    "The design recreates the traditional presentation of sasadango, with its distinctive green leaves folded around the sweet and secured with a string."
+  ],
+  "image": "images/sasadango.png",
+  "image_source": "",
+  "image_credit": ""
 }
   ]
 }
