@@ -931,6 +931,24 @@
   "image": "images/sasadango.png",
   "image_source": "",
   "image_credit": ""
+},
+    {
+  "id": "snowboard",
+  "title": "Lazing around with snowboard",
+  "prefecture": "non-limited",
+  "region": "",
+  "item": "item",
+  "type": [
+    "carded strap"
+  ],
+  "description": [
+    "Snowboarding is a winter sport in which riders glide down snowy slopes on a single board. It is commonly associated with ski resorts and snowy mountain destinations in Japan.",
+    "Rilakkuma is sitting on a yellow and white snowboard, wearing a matching yellow knitted hat and scarf. He is shown resting against the board with his paws held close to his body.",
+    "The design features Rilakkuma dressed for the cold, with a winter outfit that matches the colors of his snowboard."
+  ],
+  "image": "images/snowboard.png",
+  "image_source": "",
+  "image_credit": ""
 }
   ]
 }
