@@ -1934,6 +1934,23 @@
       "image": "images/akashi-octopus-2.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "crab-osaka-1",
+      "title": "lazing around with crab",
+      "prefecture": "osaka",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by the **kani** (カニ), or crab, specifically referencing the famous giant mechanical crab of the **kani doraku** restaurant in **dotonbori**. this iconic landmark is a symbol of **ōsaka**’s vibrant food culture and its reputation as the “nation’s kitchen,” where seafood plays a central role in the city’s culinary history.",
+        "the design features rilakkuma hugging a large, bright orange-red crab that has “**ōsaka**” (大阪) written on its shell. kiiroitori is also present, playfully clinging to a smaller crab right beside him. the background art displays a classic blue and white striped pattern reminiscent of traditional festival stalls or seafood markets, capturing the lively and energetic atmosphere of **ōsaka**’s famous entertainment districts."
+      ],
+      "image": "images/crab-osaka-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
