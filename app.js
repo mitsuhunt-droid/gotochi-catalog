@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
     hokkaido: ["hokkaido"],
     tohoku: ["aomori", "iwate", "miyagi", "akita", "yamagata", "fukushima"],
     kanto: ["ibaraki", "tochigi", "gunma", "saitama", "chiba", "tokyo", "kanagawa"],
-    chubu: ["niigata", "toyama", "ishikawa", "fukui", "yamanashi", "nagano", "gifu", "shizuoka", "aichi"],
+    chubu: ["niigata", "toyama", "ishikawa", "fukui", "yamanashi", "nagano", "gifu", "shizuoka", "aichi", "hokuriku"],
     kansai: ["mie", "shiga", "kyoto", "osaka", "hyogo", "nara", "wakayama"],
     chugoku: ["tottori", "shimane", "okayama", "hiroshima", "yamaguchi"],
     shikoku: ["tokushima", "kagawa", "ehime", "kochi"],
@@ -74,7 +74,8 @@ document.addEventListener("DOMContentLoaded", () => {
     oita: "Ōita",
     miyazaki: "Miyazaki",
     kagoshima: "Kagoshima",
-    okinawa: "Okinawa"
+    okinawa: "Okinawa",
+    hokuriku: "Hokuriku"
   };
 
   const regionNames = {

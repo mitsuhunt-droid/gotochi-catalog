@@ -46,7 +46,8 @@
     "oita",
     "miyazaki",
     "kagoshima",
-    "okinawa"
+    "okinawa",
+    "hokuriku"
   ],
   "items": [
     {
@@ -1949,6 +1950,91 @@
         "the design features rilakkuma hugging a large, bright orange-red crab that has “**ōsaka**” (大阪) written on its shell. kiiroitori is also present, playfully clinging to a smaller crab right beside him. the background art displays a classic blue and white striped pattern reminiscent of traditional festival stalls or seafood markets, capturing the lively and energetic atmosphere of **ōsaka**’s famous entertainment districts."
       ],
       "image": "images/crab-osaka-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "cormorant-fishing-1",
+      "title": "lazing around while cormorant fishing",
+      "prefecture": "gifu",
+      "region": "chubu",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **ukai** (鵜飼), a traditional **cormorant fishing** method that is a famous cultural heritage of the **gifu** (岐阜) region. it highlights this ancient practice, where skilled masters use trained cormorants to catch sweetfish (**ayu**) by the light of flaming torches, a spectacle that has been a local tradition for over 1,300 years.",
+        "the design features rilakkuma sitting directly on top of a black cormorant bird. he is holding a small net filled with freshly caught fish (**ayu**). the background art depicts a traditional fishing boat on the river under a deep blue night sky. it features a bright orange flame from the **torch (kagari-bi)** used to attract the fish."
+      ],
+      "image": "images/cormorant-fishing-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "stork-1",
+      "title": "lazing around with stork",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **hyōgo** (兵庫) prefecture, specifically the city of **toyooka**, which is world-famous for its successful efforts to reintroduce the oriental white stork (**kounotori**) into the wild. it highlights the stork as a symbol of happiness, fertility, and the region’s dedication to wildlife conservation.",
+        "the design features rilakkuma playfully riding on the back of a **white stork** in flight. the stork is carrying a small pink bundle in its beak, a traditional representation of delivering a baby. the background art depicts a clear blue sky with soft white clouds, capturing the peaceful and hopeful spirit of the **storks** soaring over the landscapes of **hyōgo**. it also features a small yellow banner in the corner, symbolizing a charm for good fortune and family."
+      ],
+      "image": "images/stork-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "black-bull-1",
+      "title": "lazing around with black bull",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the world-famous **kobe beef** (神戸ビーフ), a gourmet symbol of **hyōgo** prefecture. the black cattle represent the high-quality **wagyu** that the region is prestigious for.",
+        "the design features rilakkuma lazily lying on his stomach across the back of a large black bull that has **“kobe”** (神戸) written in red on its side. kiiroitori accompanies him, playfully riding his own miniature version of the black bull while holding a small red banner. the background art depicts the **kobe** harbor with a blue sea, a large **steamship**, and green coastal plains beneath the mountains, capturing the maritime atmosphere of the city."
+      ],
+      "image": "images/black-bull-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "whale-1",
+      "title": "lazing around with whale",
+      "prefecture": "wakayama",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by the town of **taiji** in **wakayama** prefecture, which is known as the birthplace of traditional japanese whaling and is home to the famous **taiji whale museum**. the region has a deep historical connection with these marine giants, celebrating them as a symbol of the local maritime heritage.",
+        "the design features rilakkuma lazily napping on the back of a **large blue whale**, while kiiroitori floats closely beside them. the background art depicts a whale’s tail splashing in the **pacific ocean** under a bright rainbow, capturing the coastal beauty and the significant whale-watching culture that defines the southern tip of the **kii peninsula**."
+      ],
+      "image": "images/whale-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "crab-hokuriku-1",
+      "title": "lazing around with crab",
+      "prefecture": "hokuriku",
+      "region": "chubu",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by the **echizen gani** (越前がに) or **kano gani** (加能ガニ), the high-grade snow crabs harvested from the deep, cold waters of the **hokuriku** region. known as the “king of winter delicacies,” these crabs are famous throughout japan for their dense, sweet meat and are a symbol of the rich marine bounty found along the **sea of japan** coast.",
+        "the design features rilakkuma standing and carefully holding a **small, bright red crab** in front of him. kiiroitori is by his side, playfully holding its own small red crab in its hand. the background art depicts a large orange crab silhouette against a scenic coastal view of the **hokuriku** shoreline, complete with crashing waves and rugged rocks, capturing the wintry maritime essence of the region."
+      ],
+      "image": "images/crab-hokuriku-1.png",
       "image_source": "",
       "image_credit": ""
     }
