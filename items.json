@@ -1218,6 +1218,46 @@
       "image": "images/panda-2.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "okonomiyaki-carded",
+      "title": "lazing around with okonomiyaki",
+      "prefecture": "osaka",
+      "region": "kansai",
+      "item": "food",
+      "type": [
+        "carded strap"
+      ],
+      "also_available": [
+        {
+          "label": "blister pack",
+          "id": "okonomiyaki-1"
+        }
+      ],
+      "description": [
+        "this compact version features **okonomiyaki** (お好み焼き), the savory pancake that is one of **ōsaka**’s most famous comfort foods. its name comes from “okonomi,” meaning “as you like it,” since the batter of flour and cabbage can be filled with any ingredients before being grilled on a hot iron plate.",
+        "the design focuses on rilakkuma sitting behind a little red box marked “**okonomiyaki**” (お好み焼), topped with a freshly grilled pancake covered in sauce, mayonnaise and bonito flakes, capturing the lively food culture of **ōsaka** in a portable format."
+      ],
+      "image": "images/okonomiyaki-carded.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "akashi-octopus-1",
+      "title": "lazing around with octopus",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates **akashi-dako** (明石だこ), the famous octopus of **akashi** in **hyōgo** prefecture. the strong currents of the akashi strait are said to give these octopus their firm, flavorful meat, and the city is also known for **akashiyaki**, a soft, egg-rich cousin of takoyaki.",
+        "the design features rilakkuma lying on his stomach while holding onto a bright red **octopus**, and kiiroitori rides along with a smaller one. the background art depicts the towering **akashi kaikyō bridge** (明石海峡大橋) stretching across the blue sea, with a ferry passing beneath it."
+      ],
+      "image": "images/akashi-octopus-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
