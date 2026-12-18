@@ -2453,6 +2453,23 @@
       "image": "images/happiness-station-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "nagoya-castle-1",
+      "title": "lazing around at nagoya castle",
+      "prefecture": "aichi",
+      "region": "chubu",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **nagoya castle** (名古屋城), the proud symbol of **nagoya** in **aichi** prefecture. built in the early 17th century under tokugawa ieyasu, the castle is famous for the **kinshachi** (金鯱), the golden tiger-headed fish ornaments on its roof, which are believed to protect the building from fire.",
+        "the design features rilakkuma sitting in front of a miniature **nagoya castle** with green roofs and a base marked “**nagoya-jō**” (名古屋城), while kiiroitori perches on the roof waving two fans with the japanese flag. the background art shows the grand castle and a shining golden **kinshachi** surrounded by pink cherry blossoms."
+      ],
+      "image": "images/nagoya-castle-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
