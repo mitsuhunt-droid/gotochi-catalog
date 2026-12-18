@@ -900,36 +900,36 @@
       "image_credit": ""
     },
     {
-      "id": "momiji-manju-3",
-      "title": "Lazing around with Momiji Manju #3",
-      "prefecture": "hiroshima",
-      "region": "chugoku",
-      "item": "food",
-      "type": [
-        "carded strap"
-      ],
-      "description": [
-        "This piece celebrates **momiji manju** (もみじ饅頭), a traditional Japanese confection from **Hiroshima** prefecture. These small cakes are shaped like maple leaves and are traditionally filled with sweet red bean paste, and they are one of the region's best-known local specialties.",
-        "Rilakkuma is sitting on top of a small rectangular box containing two Momiji Manju cakes. Their brown, textured surfaces are visible inside the container, while the character is positioned above them as if resting on the sweets. The miniature box features a decorative label with colorful maple leaf motifs and Japanese lettering. Its design recreates the presentation of a traditional box of Momiji Manju, incorporating the regional sweet directly into the charm."
-      ],
-      "image": "images/momiji-manju-3.png",
-      "image_source": "",
-      "image_credit": ""
-    },
-    {
-      "id": "yatai",
-      "title": "Lazing around at a yatai",
-      "prefecture": "fukushima",
-      "region": "tohoku",
-      "item": "item",
+      "id": "omi-beef-2",
+      "title": "lazing around with ōmi beef #2",
+      "prefecture": "shiga",
+      "region": "kansai",
+      "item": "animal",
       "type": [
         "blister pack"
       ],
       "description": [
-        "This piece celebrates **yatai** (屋台), small street food stalls found throughout Japan, where visitors can enjoy freshly prepared dishes and local specialties. They are particularly associated with lively evening streets and traditional food culture.",
-        "Rilakkuma is lying on a small wooden bench, wearing a white towel around his head. Beside him is a red paper lantern, while Kiiroitori is positioned above it. The miniature arrangement recreates a relaxed moment at a Japanese food stall. the background art depicts a nighttime scene with a crescent moon, stars and colorful lights. At the bottom, an illustrated yatai features a counter and food-related details, completing the street food setting."
+        "this piece celebrates **ōmi beef** (近江牛), a premium **wagyu** from **shiga** prefecture. with a history of more than 400 years, it is considered one of japan’s three great wagyu brands alongside kobe and matsusaka beef, prized for its fine marbling and tender, sweet-tasting fat.",
+        "the design features rilakkuma sitting on the back of a black bull dressed in a red saddle cloth marked “**shiga**” (滋賀). kiiroitori accompanies him, holding a small wooden sign that reads “**ōmi-gyū**” (近江牛). the background art depicts green hills and the blue waters of **lake biwa**, with black cattle grazing near a red-roofed farmhouse. at the bottom, rilakkuma and kiiroitori appear again riding a brown cow, capturing the peaceful countryside of **shiga**."
       ],
-      "image": "images/yatai.png",
+      "image": "images/omi-beef-2.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "kurobuta-1",
+      "title": "lazing around with kurobuta",
+      "prefecture": "kagoshima",
+      "region": "kyushu",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **kagoshima kurobuta** (鹿児島黒豚), the famous black pork of **kagoshima** prefecture. descended from berkshire pigs, these black pigs are known for their tender meat and light, sweet fat, and they have become one of the most celebrated local foods of southern kyūshū.",
+        "the design features rilakkuma hugging a small black pig, while kiiroitori sits beside him holding a little red flag that reads “**kagoshima**” (鹿児島). the background art depicts a wide green pasture with black pigs grazing at the foot of a large green mountain under a clear blue sky. at the bottom, rilakkuma rides a black pig with kiiroitori perched on his head, waving the same red flag."
+      ],
+      "image": "images/kurobuta-1.png",
       "image_source": "",
       "image_credit": ""
     }
