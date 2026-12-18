@@ -1632,6 +1632,97 @@
       "image": "images/tenmusu-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "kabosu-1",
+      "title": "lazing around with kabosu",
+      "prefecture": "oita",
+      "region": "kyushu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **ōita** (大分), a prefecture famous for being the leading producer of **kabosu**, a green citrus fruit closely related to **yuzu**. it highlights the region’s agricultural specialty, which is a key ingredient in local cuisine and used for its refreshing aroma and sour juice.",
+        "the design features rilakkuma lounging on top of a white fruit crate that has **“ōita special product: kabosu”** (大分特産 かぼす) written on the front. he is playfully holding a vibrant green **kabosu** fruit in the air with one paw. kiiroitori accompanies him, perched on the side and holding his own small green citrus. the background art depicts a **traditional japanese garden** with a serene waterfall and lush greenery. it captures the refreshing and natural atmosphere of the **ōita** countryside where these citrus fruits are grown."
+      ],
+      "image": "images/kabosu-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "okonomiyaki-1",
+      "title": "lazing around with okonomiyaki",
+      "prefecture": "osaka",
+      "region": "kansai",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "carded strap",
+          "id": "okonomiyaki-carded"
+        }
+      ],
+      "description": [
+        "this piece celebrates **ōsaka** (大阪), a city world-famous for its vibrant food culture and soul food. it highlights **okonomiyaki**, a savory japanese cabbage pancake that is the quintessential representative of **ōsaka**’s local gastronomy.",
+        "the design features rilakkuma lounging comfortably on a large white plate next to a freshly cooked **okonomiyaki**, which is topped with dark sauce and a mayonnaise drizzle in the shape of his own silhouette. he is holding a **kote** (a traditional metal spatula used for cooking and cutting the pancake). the background art depicts a **bustling cityscape** of **ōsaka**, featuring the iconic **tsutenkaku tower** under a warm yellow sky. it includes a red banner with **“ōsaka”** written on it and steam rising from the hot griddle, capturing the lively and delicious atmosphere of a local **okonomiyaki** restaurant."
+      ],
+      "image": "images/okonomiyaki-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "seki-saba-1",
+      "title": "lazing around with seki-saba",
+      "prefecture": "oita",
+      "region": "kyushu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **ōita** (大分), a prefecture renowned for its premium **seki-saba** (関さば). this specific variety of mackerel is caught using traditional line-fishing methods in the rapid currents of the **hoyo strait**, making it a symbol of local culinary excellence.",
+        "the design features rilakkuma sitting and carefully holding a fresh, blue-scaled **seki-saba** fish in his paws. he is positioned on a **white display base** that has **“ōita seki-saba”** (大分関のサバ) written on the front. kiiroitori accompanies him, playfully perched next to his own smaller fish. the background art depicts a **dynamic ocean scene** with crashing white waves and a large red banner. it captures the energetic spirit of the **bungo channel** and the traditional fishing culture that defines the coastal identity of **ōita**."
+      ],
+      "image": "images/seki-saba-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "mikan-1",
+      "title": "lazing around with mikan",
+      "prefecture": "ehime",
+      "region": "shikoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **ehime** (愛媛), a region renowned for producing the finest **mikan** (mandarin) in japan due to its sunny coastal climate. it highlights the prefecture’s agricultural pride and its famous citrus orchards that overlook the seto inland sea.",
+        "the design features rilakkuma sitting next to a large, translucent orange **mikan** on top of a white and red fruit crate that has **“ehime mikan”** (愛媛みかん) written on the front. kiiroitori accompanies him, playfully perched on his own smaller, translucent mandarin to the side. the background art depicts a large white suspension bridge, likely the **kurushima-kaikyo bridge**, which connects **ehime** to other islands. it also features lush green hills and scattered **mikan** fruits under a clear blue sky, capturing the scenic coastal beauty of the region."
+      ],
+      "image": "images/mikan-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "miso-stew-1",
+      "title": "lazing around with miso stew",
+      "prefecture": "aichi",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **nagoya** (名古屋), a city renowned for its rich culinary heritage in **aichi** prefecture. it highlights the famous **miso nikomi** (miso stew), a hearty dish of thick noodles simmered in a flavorful dark miso broth, which is a staple of **nagoya**’s local cuisine.",
+        "the design features rilakkuma playfully sitting inside a traditional black clay pot (**donabe**) filled with noodles and ingredients. kiiroitori accompanies him, perched on the edge of the pot and holding a **wooden ladle**, ready to serve the delicious meal. the background art depicts a **steaming pot of udon** with a red banner that reads **“nagoya meibutsu”** (名古屋名物), meaning “nagoya famous product”. it captures the warm and savory atmosphere of a traditional japanese kitchen, celebrating the comfort food of the region."
+      ],
+      "image": "images/miso-stew-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
