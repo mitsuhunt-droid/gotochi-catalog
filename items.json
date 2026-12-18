@@ -1201,6 +1201,23 @@
       "image": "images/matsuri-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "panda-2",
+      "title": "lazing around with panda #2",
+      "prefecture": "tokyo",
+      "region": "kanto",
+      "item": "animal",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates **ueno** (上野), a district in **tokyo** world-renowned for the **ueno zoo** and its beloved **giant pandas**. it highlights the cultural connection between rilakkuma and these iconic animals, which are a symbol of the area as indicated by the **“tokyo limited”** (東京限定) heart-shaped seal on the packaging.",
+        "the design features rilakkuma hugging a vibrant green bamboo trunk that has **“ueno panda”** (上野パンダ) written on it. a miniature panda is perched right next to him on the bamboo. the background art depicts a **lush bamboo forest** under a soft yellow sky with dotted patterns. it captures the playful and peaceful environment of a panda habitat, featuring additional illustrations of rilakkuma interacting with his panda friend."
+      ],
+      "image": "images/panda-2.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
