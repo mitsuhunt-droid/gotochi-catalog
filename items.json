@@ -2801,6 +2801,23 @@
       "image": "images/anniversary-5th.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "himeji-castle-1",
+      "title": "lazing around at himeji castle",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **himeji castle** (姫路城) in **hyōgo** prefecture, the largest and most visited castle in japan. its elegant white walls and roofs earned it the nickname **shirasagi-jō** (白鷺城), or “white heron castle,” and it was one of the first sites in japan to be registered as a unesco world heritage site in 1993.",
+        "the design features rilakkuma sitting on top of a shining white replica of the castle, with a base marked “**himeji-jō**” (姫路城), while kiiroitori rides on the back of a white heron beside him. the background art shows the castle towering above green pines and pink cherry blossoms, with a blue banner that reads “**himeji-jō**.”"
+      ],
+      "image": "images/himeji-castle-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
