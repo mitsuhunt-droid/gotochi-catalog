@@ -2225,6 +2225,23 @@
       "image": "images/ancient-lotus-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "ship-captain-1",
+      "title": "lazing around as ship captain",
+      "prefecture": "kanagawa",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this piece celebrates the maritime heritage of **yokohama**, one of the first ports in japan to open to foreign trade in the **19th century**. as a historic gateway to the world, the city is famous for its bustling waterfront, iconic harbor views, and its deep connection to international sailing and naval history.",
+        "the design features rilakkuma dressed as a **ship captain** in a black captain’s hat, sitting on top of a miniature black and white ship that has “**yokohama**” written on its side. kiiroitori accompanies him, also wearing a small captain’s hat. the background art depicts a large steamship sailing on the blue sea, a giant golden ship’s wheel and seagulls flying overhead, capturing the adventurous nautical spirit of **yokohama port**."
+      ],
+      "image": "images/ship-captain-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
