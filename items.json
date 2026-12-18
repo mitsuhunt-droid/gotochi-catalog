@@ -47,7 +47,8 @@
     "miyazaki",
     "kagoshima",
     "okinawa",
-    "hokuriku"
+    "hokuriku",
+    "tohoku"
   ],
   "items": [
     {
@@ -2120,6 +2121,108 @@
         "the design features rilakkuma wearing a festive red and white striped party hat while reclining on the back of a large blue and white spotted **fugu** that has “**ōsaka**” (大阪) written on its side. kiiroitori is also dressed in a matching party hat, riding a smaller pufferfish alongside him. the background art depicts a vibrant **ōsaka** street scene, complete with a giant pufferfish sign and a bowl of **takoyaki**, capturing the lively “kuidaore” (eat until you drop) spirit of the city."
       ],
       "image": "images/fugu-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "picking-tea-1",
+      "title": "lazing around while picking tea",
+      "prefecture": "shizuoka",
+      "region": "chubu",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **shizuoka tea** (静岡茶), a regional staple from japan’s premier tea-growing prefecture. it highlights the significance of this area, which accounts for over 40% of japan’s **green tea** production, celebrated for its deep aroma and the picturesque rolling hills of tea bushes that define the local landscape.",
+        "the design features rilakkuma emerging from a lush **green tea bush**, holding a fresh **tea leaf** in his paw. kiiroitori accompanies him, playfully peeking out with a small tea leaf on his head, capturing a serene and refreshing moment in the heart of the plantations. the background art depicts the majestic **mount fuji** rising over vibrant green tea fields under a clear sky, capturing the scenic beauty and refreshing spirit of this famous tea-producing region."
+      ],
+      "image": "images/picking-tea-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "mount-akagi-1",
+      "title": "lazing around at mount akagi",
+      "prefecture": "gunma",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **mount akagi** (赤城山) in **gunma** prefecture, a region famous for its scenic beauty and popular hiking trails. it highlights the area’s significance as one of the “three mountains of jomo” and its vibrant seasonal landscapes.",
+        "the design features rilakkuma dressed as a **traditional hiker**, wearing a woven straw hat and a blue and white striped towel around his neck. he has a small black bird perched on his head and carries a wooden walking stick. kiiroitori accompanies him, also wearing a hiker’s hat and carrying a **miniature signpost**. the background art depicts the serene scenery of **mount akagi** with its rolling peaks and a clear blue lake. it is decorated with orange and red autumn leaves (**momiji**) and small silhouettes of birds, capturing the peaceful spirit of a fall trek in the mountains."
+      ],
+      "image": "images/mount-akagi-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "red-shoe-1",
+      "title": "lazing around with red shoe",
+      "prefecture": "kanagawa",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by the famous japanese children’s song and statue “**akai kutsu**” (red shoes), which tells the story of a young girl from **yokohama** port.",
+        "the design features rilakkuma sitting inside a giant **red shoe**, while kiiroitori peeks out from another one right beside him. the background illustrates the **yokohama red brick warehouse** and a large passenger ship in the harbor, reflecting the iconic scenery of the **minato mirai** waterfront. it is a sweet and nostalgic tribute to the most famous legend of this international port city."
+      ],
+      "image": "images/red-shoe-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "kokeshi-1",
+      "title": "lazing around with kokeshi",
+      "prefecture": "tohoku",
+      "region": "tohoku",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **kokeshi** (こけし), traditional wooden dolls that are a famous folk craft of the **tōhoku** (東北) region. it highlights these handmade treasures, known for their simple cylindrical bodies and enlarged heads with painted floral patterns, which have become a beloved symbol of northern japanese culture.",
+        "the design features rilakkuma leaning comfortably against a **classic kokeshi doll**. the doll is decorated with vibrant red and green floral motifs on its white body. the background art depicts a **serene indoor scene** with various **kokeshi dolls** lined up, capturing the nostalgic and warm atmosphere of a traditional craft workshop. the packaging features a red seal in the top left corner that reads **“tōhoku limited”** (東北限定), identifying it as a regional exclusive from the northern prefectures."
+      ],
+      "image": "images/kokeshi-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "kure-sailor-1",
+      "title": "lazing around as kure sailor",
+      "prefecture": "hiroshima",
+      "region": "chugoku",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is inspired by **kure**, a port city famous for its maritime history and shipbuilding industry. it highlights the nautical charm of the region, which is home to the **yamato museum** and a major japanese naval base.",
+        "the design features rilakkuma in his classic form, wearing a white sailor hat and a blue neckerchief. he is playfully leaning against a large white anchor that has **“yamato”** written on it, referencing the famous battleship built in **kure**. kiiroitori accompanies him, wearing his own miniature sailor outfit and holding a red signal flag. the background art depicts a maritime scene with a large steamship, a red bridge characteristic of the area, and seagulls flying over the blue sea, capturing the historic naval spirit of **kure**."
+      ],
+      "image": "images/kure-sailor-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "ancient-lotus-1",
+      "title": "lazing around with ancient lotus",
+      "prefecture": "saitama",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece features the **kodaihasu** (古代蓮), or ancient lotus, the floral symbol of gyoda city in **saitama** prefecture. these rare flowers, also known as “gyoda lotus”, bloomed from seeds estimated to be between 1,400 and 3,000 years old that were accidentally unearthed during construction in 1971.",
+        "the design depicts rilakkuma standing atop a large, vibrant green lotus leaf while holding a blooming pink **kodaihasu** flower. beside him, kiiroitori is tucked playfully under a lotus petal. the background art illustrates the lush ponds of the **kodaihasu no sato** (ancient lotus park), capturing the serene beauty of these “living fossils” that draw thousands of visitors during the summer months."
+      ],
+      "image": "images/ancient-lotus-1.png",
       "image_source": "",
       "image_credit": ""
     }
