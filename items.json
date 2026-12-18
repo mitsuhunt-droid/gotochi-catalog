@@ -949,6 +949,24 @@
   "image": "images/snowboard.png",
   "image_source": "",
   "image_credit": ""
+},
+    {
+  "id": "momiji-manju",
+  "title": "Lazing around with Momiji Manju",
+  "prefecture": "hiroshima",
+  "region": "chugoku",
+  "item": "food",
+  "type": [
+    "carded strap"
+  ],
+  "description": [
+    "**Momiji Manju** is a traditional Japanese sweet from **Hiroshima Prefecture**. These small cakes are shaped like maple leaves and are commonly filled with sweet red bean paste.",
+    "**Rilakkuma** is sitting on top of a small box containing two brown Momiji Manju cakes. The cakes are arranged side by side, with their textured surfaces visible inside the container.",
+    "The miniature box features a decorative label with maple leaf motifs, completing the charm's representation of this local Hiroshima specialty."
+  ],
+  "image": "images/momiji-manju.png",
+  "image_source": "",
+  "image_credit": ""
 }
   ]
 }
