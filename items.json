@@ -1377,6 +1377,40 @@
       "image": "images/kaminarimon-3.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-onsen",
+      "title": "korilakkuma with onsen",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "scenery",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the cultural importance of the **onsen** (温泉), or natural hot springs, which are found in abundance across japan’s **volcanic archipelago**. a visit to an onsen is a quintessential japanese experience, offering relaxation and healing through **mineral-rich waters** in beautiful natural settings, often accompanied by traditional hospitality.",
+        "the design features korilakkuma soaking peacefully in a small **stone bath**, with a traditional white towel folded neatly on her head to keep it dry while bathing. the background art depicts a scenic outdoor bath (**rotenburo**) set against rolling green hills and a clear blue sky, capturing the serene and rejuvenating atmosphere of a mountain hot spring resort."
+      ],
+      "image": "images/korilakkuma-onsen.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "whirlpools-1",
+      "title": "lazing around with whirlpools",
+      "prefecture": "tokushima",
+      "region": "shikoku",
+      "item": "scenery",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this edition features **uzushio** (渦潮), the natural whirlpools of the naruto strait in **tokushima** prefecture, formed by tidal differences between the seto inland sea and the pacific ocean.",
+        "in this playful design, rilakkuma’s body curves like swirling water, while kiiroitori holds a **narutomaki**, a visual pun on the city of **naruto**. the background illustration depicts the **onaruto bridge**, the famous sightseeing spot where visitors gather to watch the currents swirl below."
+      ],
+      "image": "images/whirlpools-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
