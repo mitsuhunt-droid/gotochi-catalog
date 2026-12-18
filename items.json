@@ -91,6 +91,7 @@
       "prefecture": "tokyo",
       "region": "kanto",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -108,6 +109,7 @@
       "prefecture": "hyogo",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -125,6 +127,7 @@
       "prefecture": "toyama",
       "region": "chubu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -142,6 +145,7 @@
       "prefecture": "fukuoka",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -250,6 +254,7 @@
       "prefecture": "shizuoka",
       "region": "chubu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -267,6 +272,7 @@
       "prefecture": "kumamoto",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -301,6 +307,7 @@
       "prefecture": "fukushima",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -318,6 +325,7 @@
       "prefecture": "osaka",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -335,6 +343,7 @@
       "prefecture": "nagano",
       "region": "chubu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -369,6 +378,7 @@
       "prefecture": "mie",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -386,6 +396,7 @@
       "prefecture": "mie",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -556,6 +567,7 @@
       "prefecture": "akita",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -573,6 +585,7 @@
       "prefecture": "hokkaido",
       "region": "hokkaido",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -607,6 +620,7 @@
       "prefecture": "kagoshima",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -658,6 +672,7 @@
       "prefecture": "kumamoto",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -692,6 +707,7 @@
       "prefecture": "nagano",
       "region": "chubu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -726,6 +742,7 @@
       "prefecture": "okayama",
       "region": "chugoku",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -743,6 +760,7 @@
       "prefecture": "okinawa",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "split ring"
       ],
@@ -760,6 +778,7 @@
       "prefecture": "fukuoka",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "carded strap"
       ],
@@ -794,6 +813,7 @@
       "prefecture": "okayama",
       "region": "chugoku",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -811,6 +831,7 @@
       "prefecture": "fukuoka",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -913,6 +934,7 @@
       "prefecture": "tochigi",
       "region": "kanto",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "carded strap"
       ],
@@ -959,6 +981,7 @@
       "prefecture": "yamagata",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "vegetable",
       "type": [
         "carded strap"
       ],
@@ -982,6 +1005,7 @@
       "prefecture": "yamagata",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "carded strap"
       ],
@@ -1028,6 +1052,7 @@
       "prefecture": "yamagata",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "vegetable",
       "type": [
         "blister pack"
       ],
@@ -1051,6 +1076,7 @@
       "prefecture": "yamagata",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1074,6 +1100,7 @@
       "prefecture": "tochigi",
       "region": "kanto",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1188,6 +1215,7 @@
       "prefecture": "kanagawa",
       "region": "kanto",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "lobster claw"
       ],
@@ -1239,6 +1267,7 @@
       "prefecture": "osaka",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "carded strap"
       ],
@@ -1438,6 +1467,7 @@
       "prefecture": "non-limited",
       "region": "",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -1455,6 +1485,7 @@
       "prefecture": "non-limited",
       "region": "",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -1472,6 +1503,7 @@
       "prefecture": "non-limited",
       "region": "",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -1489,6 +1521,7 @@
       "prefecture": "non-limited",
       "region": "",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -1506,6 +1539,7 @@
       "prefecture": "non-limited",
       "region": "",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -1523,6 +1557,7 @@
       "prefecture": "shizuoka",
       "region": "chubu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1540,6 +1575,7 @@
       "prefecture": "tochigi",
       "region": "kanto",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1563,6 +1599,7 @@
       "prefecture": "yamanashi",
       "region": "chubu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1580,6 +1617,7 @@
       "prefecture": "hokkaido",
       "region": "hokkaido",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1597,6 +1635,7 @@
       "prefecture": "ibaraki",
       "region": "kanto",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1614,6 +1653,7 @@
       "prefecture": "nagasaki",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -1631,6 +1671,7 @@
       "prefecture": "kagoshima",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "vegetable",
       "type": [
         "blister pack"
       ],
@@ -1648,6 +1689,7 @@
       "prefecture": "aichi",
       "region": "chubu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1665,6 +1707,7 @@
       "prefecture": "oita",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1682,6 +1725,7 @@
       "prefecture": "osaka",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1705,6 +1749,7 @@
       "prefecture": "oita",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1722,6 +1767,7 @@
       "prefecture": "ehime",
       "region": "shikoku",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1739,6 +1785,7 @@
       "prefecture": "aichi",
       "region": "chubu",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1756,6 +1803,7 @@
       "prefecture": "tochigi",
       "region": "kanto",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1779,6 +1827,7 @@
       "prefecture": "nagano",
       "region": "chubu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1802,6 +1851,7 @@
       "prefecture": "osaka",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1819,6 +1869,7 @@
       "prefecture": "hyogo",
       "region": "kansai",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1836,6 +1887,7 @@
       "prefecture": "hokkaido",
       "region": "hokkaido",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1853,6 +1905,7 @@
       "prefecture": "miyagi",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1870,6 +1923,7 @@
       "prefecture": "miyagi",
       "region": "tohoku",
       "item": "food",
+      "subcategory": "dish",
       "type": [
         "blister pack"
       ],
@@ -1887,6 +1941,7 @@
       "prefecture": "hyogo",
       "region": "kansai",
       "item": "food",
+      "subcategory": "vegetable",
       "type": [
         "blister pack"
       ],
@@ -1904,6 +1959,7 @@
       "prefecture": "okinawa",
       "region": "kyushu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -1921,6 +1977,7 @@
       "prefecture": "nagano",
       "region": "chubu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -2500,6 +2557,7 @@
       "prefecture": "nagano",
       "region": "chubu",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],
@@ -2517,6 +2575,7 @@
       "prefecture": "non-limited",
       "region": "",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -2534,6 +2593,7 @@
       "prefecture": "okayama",
       "region": "chugoku",
       "item": "food",
+      "subcategory": "pastry",
       "type": [
         "blister pack"
       ],
@@ -2625,6 +2685,7 @@
       "prefecture": "hyogo",
       "region": "kansai",
       "item": "food",
+      "subcategory": "vegetable",
       "type": [
         "blister pack"
       ],
@@ -2676,6 +2737,7 @@
       "prefecture": "okayama",
       "region": "chugoku",
       "item": "food",
+      "subcategory": "fruit",
       "type": [
         "blister pack"
       ],

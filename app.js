@@ -210,6 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const tags = makeElement("div", "tags");
     const list = [];
     if (item.item) list.push([item.item, () => setFilter(itemFilter, item.item)]);
+    if (item.subcategory) list.push([item.subcategory, () => setSubcategory(item.item, item.subcategory)]);
     const pref = prefectureOf(item);
     list.push([pref === NON_LIMITED ? "non-limited" : (prefectureNames[pref] || pref).toLowerCase(),
       () => setFilter(prefectureFilter, pref)]);
@@ -227,7 +228,18 @@ document.addEventListener("DOMContentLoaded", () => {
     return tags;
   }
 
+  // exact subcategory filter (#dish, #fruit…), set by clicking a tag
+  let activeSubcategory = "";
+
+  function setSubcategory(category, sub) {
+    resetFilters();
+    itemFilter.value = category;
+    activeSubcategory = sub;
+    afterTagClick();
+  }
+
   function resetFilters() {
+    activeSubcategory = "";
     search.value = "";
     prefectureFilter.value = "";
     itemFilter.value = "";
@@ -410,6 +422,7 @@ document.addEventListener("DOMContentLoaded", () => {
         prefectureNames[prefectureOf(item)],
         item.region,
         item.item,
+        item.subcategory,
         ...(item.type || []),
         ...(Array.isArray(item.description) ? item.description : [item.description || ""])
       ].join(" ").replace(/\*\*/g, ""));
@@ -418,11 +431,13 @@ document.addEventListener("DOMContentLoaded", () => {
       const matchesPrefecture = !selectedPrefecture || prefectureOf(item) === selectedPrefecture;
       const matchesItem = !selectedItem || item.item === selectedItem;
       const matchesType = !selectedType || (item.type || []).includes(selectedType);
+      const matchesSub = !activeSubcategory || item.subcategory === activeSubcategory;
 
       return matchesSearch &&
         matchesPrefecture &&
         matchesItem &&
-        matchesType;
+        matchesType &&
+        matchesSub;
     });
 
     renderItems(filtered);
@@ -434,7 +449,7 @@ document.addEventListener("DOMContentLoaded", () => {
     grid.replaceChildren();
 
     resultCount.textContent =
-      `${items.length} gotochi`;
+      `${items.length} gotochi` + (activeSubcategory ? ` · #${activeSubcategory}` : "");
 
     emptyState.hidden = items.length !== 0;
 
@@ -446,17 +461,14 @@ document.addEventListener("DOMContentLoaded", () => {
   // CLEAR FILTERS
 
   function clearFilters() {
-    search.value = "";
-    prefectureFilter.value = "";
-    itemFilter.value = "";
-    typeFilter.value = "";
+    resetFilters();
 
     applyFilters();
   }
 
   search.addEventListener("input", applyFilters);
   prefectureFilter.addEventListener("change", applyFilters);
-  itemFilter.addEventListener("change", applyFilters);
+  itemFilter.addEventListener("change", () => { activeSubcategory = ""; applyFilters(); });
   typeFilter.addEventListener("change", applyFilters);
   clearButton.addEventListener("click", clearFilters);
 
