@@ -1530,6 +1530,23 @@
       "image": "images/strawberry-2.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "peach-yamanashi-1",
+      "title": "lazing around with peach",
+      "prefecture": "yamanashi",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **yamanashi momo** (山梨桃), or yamanashi peach. **yamanashi** prefecture is the leading producer of peaches in japan, world-renowned for fruits that are exceptionally large, juicy, and sweet, often referred to as “the jewelry of the orchard.”",
+        "the design features rilakkuma sitting comfortably atop a giant, soft pink peach that has “**yamanashi**” (山梨) written on it. kiiroitori is playfully attached to a smaller peach alongside him. the background art illustrates a lush peach orchard with **mount fuji** in the distance, capturing the sunny and fertile landscape of the **kofu basin** where these premium fruits are harvested."
+      ],
+      "image": "images/peach-yamanashi-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
