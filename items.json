@@ -1775,6 +1775,23 @@
       "image": "images/apple-2.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "takoyaki-2",
+      "title": "lazing around with takoyaki #2",
+      "prefecture": "osaka",
+      "region": "kansai",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is a second variation of the **takoyaki** (たこ焼き) theme from **ōsaka**. unlike the standard version, this design specifically highlights the traditional way of serving these octopus balls in a “kyobune” (thin wooden boat-shaped dish), a classic sight in the street food stalls of **dotonbori**.",
+        "the design features rilakkuma sitting inside a small wooden boat alongside a large, saucy **takoyaki** topped with a sprinkle of green seaweed. kiiroitori is also present, playfully holding onto a second takoyaki just behind him. the background art showcases the **ōsaka castle** and a modern cityscape under a blue sky, emphasizing the blend of history and the vibrant food culture that defines **ōsaka**."
+      ],
+      "image": "images/takoyaki-2.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
