@@ -895,7 +895,24 @@
   "image": "images/mentaiko.png",
   "image_source": "",
   "image_credit": ""
+},  
+{
+  "id": "tulip-1",
+  "title": "Lazing around with tulip",
+  "prefecture": "nagasaki",
+  "region": "kyushu",
+  "item": "item",
+  "type": [
+    "blister pack"
+  ],
+  "description": [
+    "This piece celebrates **Nagasaki** prefecture through tulips, flowers closely associated with **Huis Ten Bosch**, a Dutch-inspired theme park in Nagasaki known for its seasonal flower displays. Tulips are one of the park's characteristic floral attractions, making them a fitting representation of the region.",
+    "The design features **Rilakkuma** nestled inside a bright red tulip, with green leaves at its base. **Kiiroitori** accompanies him in a separate charm, dressed in an orange tulip with green leaves, complementing the floral theme.",
+    "The background card features a colorful landscape with a traditional Dutch-style windmill, buildings, green hills and flower fields beneath a blue sky with white clouds. Pink, yellow and orange floral sections decorate the scenery, while the original packaging identifies the design as exclusive to **Nagasaki** (長崎限定)."
+  ],
+  "image": "images/tulip.png",
+  "image_source": "",
+  "image_credit": ""
 }
-
   ]
 }
