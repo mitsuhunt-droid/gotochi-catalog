@@ -1265,6 +1265,12 @@
       "type": [
         "lobster claw"
       ],
+      "also_available": [
+        {
+          "label": "korilakkuma version",
+          "id": "korilakkuma-octopus"
+        }
+      ],
       "description": [
         "this piece celebrates **akashi-dako** (明石だこ), the famous octopus of **akashi** in **hyōgo** prefecture. the strong currents of the akashi strait are said to give these octopus their firm, flavorful meat, and the city is also known for **akashiyaki**, a soft, egg-rich cousin of takoyaki.",
         "the design features rilakkuma lying on his stomach while holding onto a bright red **octopus**, and kiiroitori rides along with a smaller one. the background art depicts the towering **akashi kaikyō bridge** (明石海峡大橋) stretching across the blue sea, with a ferry passing beneath it."
@@ -2553,6 +2559,131 @@
         "the design features korilakkuma dressed as a shinsengumi member in a light blue haori and a white headband, raising a wooden sword, while kiiroitori joins her with a matching headband and a small “**makoto**” (誠) banner. the background art shows the vermilion gate of **yasaka shrine** (八坂神社) in gion, surrounded by green trees."
       ],
       "image": "images/korilakkuma-shinsengumi.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "kinkakuji-1",
+      "title": "lazing around at kinkaku-ji",
+      "prefecture": "kyoto",
+      "region": "kansai",
+      "item": "structure",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **kinkaku-ji** (金閣寺), the temple of the golden pavilion in **kyoto**. covered in gold leaf and reflected in its mirror pond, the pavilion is one of japan’s most famous sights and part of the unesco world heritage site of the historic monuments of ancient kyoto.",
+        "the design features rilakkuma hugging a shining golden replica of the **golden pavilion**, while kiiroitori holds a golden fan. the background art shows the pavilion among green trees under a soft yellow sky."
+      ],
+      "image": "images/kinkakuji-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "jinrikisha-1",
+      "title": "lazing around in jinrikisha",
+      "prefecture": "kyoto",
+      "region": "kansai",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **jinrikisha** (人力車), the hand-pulled rickshaws that carry visitors through the historic streets of **kyoto**, especially around the bamboo groves of arashiyama and the old lanes of higashiyama.",
+        "the design features rilakkuma riding in a dark wooden rickshaw with a red seat while holding a little green treat, and kiiroitori wears the round hat of a rickshaw puller. the background art shows a tall bamboo grove and a banner that reads “**kyoto jinrikisha**” (京都人力車)."
+      ],
+      "image": "images/jinrikisha-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-octopus",
+      "title": "korilakkuma with octopus",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "rilakkuma version",
+          "id": "akashi-octopus-1"
+        }
+      ],
+      "description": [
+        "this piece is a korilakkuma variation of the **akashi-dako** (明石だこ) theme from **akashi** in **hyōgo** prefecture, home to the famous octopus of the akashi strait, whose strong currents are said to give them their firm, flavorful meat.",
+        "the design features korilakkuma resting with a bright red **octopus**, while kiiroitori holds on to a smaller one. the background art depicts the **akashi kaikyō bridge** (明石海峡大橋) over the blue sea, with a ferry passing beneath it."
+      ],
+      "image": "images/korilakkuma-octopus.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-onion",
+      "title": "korilakkuma with onion",
+      "prefecture": "hyogo",
+      "region": "kansai",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece is a korilakkuma variation of the **awaji tamanegi** (淡路たまねぎ) theme from **awaji island** in **hyōgo** prefecture, famous throughout japan for its exceptionally sweet and juicy onions.",
+        "the design features korilakkuma sitting on a white crate marked “**awaji-shima tamanegi**” (淡路島たまねぎ) next to a big golden onion, while kiiroitori peeks out beside her. the background art shows the akashi kaikyō bridge over the sea and a field of ripe onions."
+      ],
+      "image": "images/korilakkuma-onion.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-ski",
+      "title": "korilakkuma with ski",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **skiing** (スキー), one of japan’s favorite winter activities, enjoyed on the powdery snow of its many mountain resorts.",
+        "the design features korilakkuma in a pink knit hat and scarf gliding on pink skis, while kiiroitori joins her in a blue hat. the background art shows snowy mountains and frosted pine trees under a clear blue sky."
+      ],
+      "image": "images/korilakkuma-ski.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "pilot-1",
+      "title": "lazing around as pilot",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates air travel with a design sold at japan’s **airport shops**, part of the same airport series as the yellow airplane.",
+        "the design features rilakkuma in a blue pilot’s cap lying across a white **airplane** and waving as if ready for takeoff, while kiiroitori wears a matching cap. the background art shows another plane flying past a bright rainbow and fluffy white clouds."
+      ],
+      "image": "images/pilot-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "peach-okayama-1",
+      "title": "lazing around with peach",
+      "prefecture": "okayama",
+      "region": "chugoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **white peaches** (白桃) of **okayama** prefecture, famous for their pale skin, juicy flesh and delicate sweetness, and closely tied to the local legend of **momotarō**, the peach boy.",
+        "the design features rilakkuma lying on a white box marked “**okayama momo**” (岡山桃) while holding a soft pink peach, and kiiroitori carries one of his own. the background art shows peach branches heavy with fruit in front of the black walls of **okayama castle**."
+      ],
+      "image": "images/peach-okayama-1.png",
       "image_source": "",
       "image_credit": ""
     }
