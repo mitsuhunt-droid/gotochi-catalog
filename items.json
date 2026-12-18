@@ -2037,6 +2037,91 @@
       "image": "images/crab-hokuriku-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "sakura-shrimp-1",
+      "title": "lazing around with sakura shrimp",
+      "prefecture": "shizuoka",
+      "region": "chubu",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece features the **sakura-ebi** (桜えび), or sakura shrimp, a rare and tiny deep-water shrimp that is a specialty of **suruga bay** in **shizuoka** prefecture. these shrimp are named for their beautiful translucent pink color, which resembles cherry blossoms, and they are traditionally dried on the banks of the **fuji river**, creating a stunning pink landscape against the backdrop of the mountains.",
+        "the design features rilakkuma hugging a large, bright pink **sakura-ebi**, while kiiroitori perches on a smaller shrimp beside him, holding a small sign that reads “**sakura-ebi**” (桜エビ). the background art illustrates **mount fuji** overlooking the blue waters of **suruga bay**, with silhouettes of the pink shrimp jumping through the waves, capturing the coastal charm of the region."
+      ],
+      "image": "images/sakura-shrimp-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "whale-shark-1",
+      "title": "lazing around with whale shark",
+      "prefecture": "okinawa",
+      "region": "kyushu",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **jinbei-zame** (ジンベエザメ), or whale shark, which is the star attraction of the world-famous **churaumi aquarium** in **okinawa**. as the largest fish in the sea, the whale shark has become a beloved icon of the archipelago, representing the rich biodiversity and the majestic tropical waters of the southern islands.",
+        "the design features rilakkuma sitting calmly on the back of a deep blue **whale shark** adorned with its characteristic **white spots**. kiiroitori is also present, hitching a ride on a smaller whale shark just above them. the background art depicts several whale sharks swimming through clear, bubbly blue waters, capturing the immersive and awe-inspiring experience of the massive “**kuroshio sea**” tank that has made **okinawa** a top destination for marine life lovers."
+      ],
+      "image": "images/whale-shark-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "mutsugoro-1",
+      "title": "lazing around with mutsugoro",
+      "prefecture": "saga",
+      "region": "kyushu",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece features the **mutsugoro** (ムツゴロウ), or bluespotted mudhopper, a unique amphibious fish that inhabits the vast mudflats of the **ariake sea** in **saga** prefecture. these creatures are a protected species and a symbol of the local ecosystem, known for “walking” on the mud during low tide.",
+        "the design depicts rilakkuma sitting on a **gata-ski**, a traditional wooden sled used by local fishermen to navigate the soft mud, while holding a small tub with a tiny **mutsugoro** inside. kiiroitori is also seen balanced on his own miniature sled. the background art illustrates the expansive gray mudflats of the **ariake sea** under a clear sky, capturing one of the most distinctive coastal landscapes of **kyushu**."
+      ],
+      "image": "images/mutsugoro-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "sand-dunes-1",
+      "title": "lazing around at sand dunes",
+      "prefecture": "tottori",
+      "region": "chugoku",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **tottori sand dunes** (鳥取砂丘), a natural wonder located in **tottori** prefecture along the sea of japan coast. it highlights the popular tourist activity of **camel riding**, which is a signature experience for visitors exploring the vast, desert-like landscape of the region.",
+        "the design features rilakkuma playfully riding on the back of a **light yellow camel**. the camel is adorned with a **traditional red saddle** and a decorative harness. the background art depicts the sweeping golden **sand dunes** under a clear blue sky, capturing the unique atmosphere of this geological treasure."
+      ],
+      "image": "images/sand-dunes-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "fugu-1",
+      "title": "lazing around with fugu",
+      "prefecture": "osaka",
+      "region": "kansai",
+      "item": "animal",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece features the **fugu** (フグ), or pufferfish, a delicacy deeply rooted in the culinary identity of **ōsaka**. the city is famous for its high consumption of this fish, notably represented by the massive, iconic pufferfish lantern that once hung in the **tsutenkaku** and **dotonbori** districts, serving as a landmark for locals and tourists alike.",
+        "the design features rilakkuma wearing a festive red and white striped party hat while reclining on the back of a large blue and white spotted **fugu** that has “**ōsaka**” (大阪) written on its side. kiiroitori is also dressed in a matching party hat, riding a smaller pufferfish alongside him. the background art depicts a vibrant **ōsaka** street scene, complete with a giant pufferfish sign and a bowl of **takoyaki**, capturing the lively “kuidaore” (eat until you drop) spirit of the city."
+      ],
+      "image": "images/fugu-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
