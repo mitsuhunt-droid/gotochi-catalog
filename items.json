@@ -179,6 +179,12 @@
       "type": [
         "blister pack"
       ],
+      "also_available": [
+        {
+          "label": "rilakkuma version",
+          "id": "happiness-station-1"
+        }
+      ],
       "description": [
         "this piece is a variation of the **kofuku station** (幸福駅) theme from **hokkaidō**, featuring korilakkuma. known as the “station of happiness”, this landmark in the **tokachi** region is famous for its romantic legacy, where visitors from all over the world come to post wooden plaques and buy symbolic tickets to a lifetime of joy.",
         "the design features korilakkuma dressed in a charming navy station master’s hat, leaning over a large pink replica of the iconic **kofuku** ticket that reads “bound for happiness” (幸福ゆき). kiiroitori joins the scene wearing his own conductor’s cap, playfully perched atop a vibrant pink heart that proudly displays “hokkaidō.” the background art depicts the classic orange train cars and the peaceful, open landscapes of northern japan, capturing the nostalgic and hopeful spirit of this beloved memorial park."
@@ -2337,6 +2343,114 @@
         "the design features rilakkuma sitting atop a bright **yellow airplane** that has a large orange “r” on its tail fin. he is wearing a blue pilot’s cap, ready for takeoff. kiiroitori accompanies him, also wearing a matching pilot’s hat and playfully clinging to the plane’s wing. the background art depicts a **clear blue sky** filled with fluffy white clouds and another pink airplane flying in the distance. it captures the lighthearted and adventurous spirit of a journey through the **skies**."
       ],
       "image": "images/airplane-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "agu-pork-1",
+      "title": "relaxing with agū pork",
+      "prefecture": "okinawa",
+      "region": "kyushu",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **agū pork** (アグー豚) from **okinawa** prefecture. prized as a famous culinary specialty of the island, agū is a rare, indigenous okinawan black pig breed known for its rich flavor and tenderness.",
+        "the design features rilakkuma lounging comfortably on top of a cute black pig figurine marked with the clear inscription “**agū ton**” (アグー豚), adorned with a vibrant red hibiscus flower. kiiroitori joins in on the tropical fun, resting atop a matching mini black pig charm alongside a small hibiscus blossom. the background art captures a lush island pasture lined with **hibiscus flowers** under a bright, tropical sky. it is a charming tribute to the local agricultural heritage and laid-back island vibes of **okinawa.**"
+      ],
+      "image": "images/agu-pork-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "ise-1",
+      "title": "lazing around at ise",
+      "prefecture": "mie",
+      "region": "kansai",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **ise** (伊勢), home to the grand shrine, which is one of the most important and holiest sites in **shinto** culture. it pays tribute to the historic and spiritual significance of this city located in **mie** prefecture.",
+        "the design features rilakkuma sitting and holding a red traditional fan (**sensu**) that has “**ise**” (伊勢) written on it. he is wearing a golden headpiece that resembles the sacred architecture of the shrine. kiiroitori accompanies him, also wearing a smaller version of the headpiece and holding his own red fan. the background art depicts a large wooden **torii** gate, a symbol of the entrance to a sacred space. it is surrounded by lush green pine trees and stone paths, capturing the serene atmosphere of the **ise grand shrine**."
+      ],
+      "image": "images/ise-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "ryusou-1",
+      "title": "lazing around in ryusou",
+      "prefecture": "okinawa",
+      "region": "kyushu",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the traditional culture of **okinawa** through **ryusou** (琉装), the distinctive heritage clothing of the former ryukyu kingdom. it highlights the vibrant colors and unique accessories that define the island’s artistic history.",
+        "the design features rilakkuma wearing a purple **hachimaki** (traditional headband) and holding a colorful **hanagasa**, the iconic flower-shaped hat used in okinawan traditional dance. kiiroitori is by his side, also wearing a matching miniature **hanagasa**. the background art showcases the majestic **shuri castle** (shurijo), a world heritage site, surrounded by tropical hibiscus flowers and a bright blue sky, perfectly capturing the regal and cultural spirit of **okinawa**."
+      ],
+      "image": "images/ryusou-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "fushimi-sake-1",
+      "title": "lazing around with fushimi sake",
+      "prefecture": "kyoto",
+      "region": "kansai",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **fushimi** (伏見), one of japan’s most famous sake-producing districts located in southern **kyoto**. known for its high-quality spring water, the area has been the heart of sake brewing for centuries.",
+        "the design features rilakkuma hugging a large bottle of sake that has **“fushimi”** (伏見) written on the label. he is wearing a white cloth (**tenugui**) wrapped around his head, a style often associated with traditional japanese workers or people relaxing at an **izakaya**. kiiroitori accompanies him, also wearing a head cloth and playfully holding a small white sake cup (**choko**) and a serving bottle (**tokkuri**). the background art depicts a traditional sake brewery warehouse (**kura**) with its characteristic white walls and wood paneling, set behind a weeping willow tree, capturing the historic and serene atmosphere of the **fushimi** district."
+      ],
+      "image": "images/fushimi-sake-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "tanuki-1",
+      "title": "lazing around with tanuki",
+      "prefecture": "shiga",
+      "region": "kansai",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **shigaraki-yaki** (信楽焼), the traditional stoneware pottery from the town of **shigaraki** in **shiga** prefecture. the region is famous throughout japan for its ceramic **tanuki** (raccoon dog) statues, which are believed to bring good fortune and prosperity to businesses and homes.",
+        "the design features rilakkuma standing and hugging a classic **shigaraki tanuki** figure, complete with its characteristic straw hat and a sake bottle. the background art depicts the scenic landscape of **shiga**, featuring the rolling green hills and the traditional kilns of the pottery village, capturing the rustic and lucky charm of this historic craft."
+      ],
+      "image": "images/tanuki-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "happiness-station-1",
+      "title": "lazing around at happiness station",
+      "prefecture": "hokkaido",
+      "region": "hokkaido",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "korilakkuma version",
+          "id": "korila-happiness-1"
+        }
+      ],
+      "description": [
+        "this piece is inspired by **kofuku station** (幸福駅), whose name literally translates to “happiness station.” located in **hokkaidō**, it became a world-famous spot for travelers to buy “tickets to happiness”, a tradition that continues today even though the station is now a memorial park.",
+        "the design features rilakkuma dressed as a station master, leaning over a giant pink replica of the famous **kofuku** train ticket. beside him, kiiroitori also wears a conductor’s hat and holds a heart-shaped charm that says “**hokkaidō**.” the background illustrates the nostalgic orange train cars and the serene landscape of the **tokachi** region, celebrating the station’s legacy as a cherished landmark for good fortune."
+      ],
+      "image": "images/happiness-station-1.png",
       "image_source": "",
       "image_credit": ""
     }
