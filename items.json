@@ -1128,6 +1128,12 @@
       "type": [
         "blister pack"
       ],
+      "also_available": [
+        {
+          "label": "korilakkuma version",
+          "id": "korilakkuma-shisa"
+        }
+      ],
       "description": [
         "this piece celebrates the **shīsā** (シーサー), the lion-like guardian of **okinawa**. usually placed in pairs on rooftops and gateways, these protective figures are believed to ward off evil spirits and bring good fortune to the home.",
         "the design features rilakkuma sitting beside an orange **shīsā**, while kiiroitori rests on a green leaf. the background art depicts a traditional house with a **red-tiled roof**, the blue ocean and bright hibiscus flowers, capturing the warm island atmosphere of **okinawa**."
@@ -2240,6 +2246,97 @@
         "the design features rilakkuma dressed as a **ship captain** in a black captain’s hat, sitting on top of a miniature black and white ship that has “**yokohama**” written on its side. kiiroitori accompanies him, also wearing a small captain’s hat. the background art depicts a large steamship sailing on the blue sea, a giant golden ship’s wheel and seagulls flying overhead, capturing the adventurous nautical spirit of **yokohama port**."
       ],
       "image": "images/ship-captain-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "ship-captain-2",
+      "title": "lazing around as ship captain #2",
+      "prefecture": "kanagawa",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the maritime heritage of **yokohama**, one of the first ports in japan to open to foreign trade in the **19th century**. as a historic gateway to the world, the city is famous for its bustling waterfront, iconic harbor views, and its deep connection to international sailing and naval history.",
+        "the design features rilakkuma dressed as a **ship captain**, wearing a traditional white and gold sailor’s hat while steering a classic wooden ship’s wheel that has “**yokohama**” inscribed on it. kiiroitori accompanies him, also wearing a small captain’s hat and holding a golden compass. the background art depicts a large steamship docked at the **yokohama port**, with the silhouette of the **bay bridge** and seagulls flying over the blue harbor, capturing the adventurous nautical spirit of the city."
+      ],
+      "image": "images/ship-captain-2.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "korilakkuma-shisa",
+      "title": "korilakkuma with shīsā",
+      "prefecture": "okinawa",
+      "region": "kyushu",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "rilakkuma version",
+          "id": "shisa-1"
+        }
+      ],
+      "description": [
+        "this piece celebrates the **shīsā** (シーサー), traditional ryukyuan cultural artifacts that are cross-breeds between a lion and a dog, believed to protect against evil spirits. they are a quintessential symbol of **okinawa** and are found guarding the entrances and rooftops of homes across the islands.",
+        "the design features korilakkuma sitting and holding a bright orange **shīsā** statue. kiiroitori is by her side, playfully paired with his own miniature **shīsā**. the background art showcases traditional okinawan architecture with its characteristic red-tiled roofs and white limestone walls, surrounded by vibrant red hibiscus flowers and a bright blue sky, perfectly capturing the warm and protective spirit of **okinawa**."
+      ],
+      "image": "images/korilakkuma-shisa.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "mito-komon-1",
+      "title": "lazing around as mito komon",
+      "prefecture": "ibaraki",
+      "region": "kanto",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **mito** (水戸), a city famous for its connection to the legendary lord **tokugawa mitsukuni**, popularly known as **mito komon**. it highlights the rich historical heritage of **ibaraki** prefecture through one of japan’s most beloved cultural icons.",
+        "the design features rilakkuma dressed as the wandering lord, wearing a traditional yellow kimono and a matching headpiece. he is proudly holding an **inro** (a traditional decorative case), which is a famous symbol of his authority. kiiroitori accompanies him, also holding his own miniature **inro** and dressed for the journey. the background art depicts a traditional japanese house and garden, likely inspired by the famous **kairakuen garden** in mito. it is decorated with **plum blossoms** (ume) under a clear blue sky, capturing the historical and peaceful atmosphere of the region."
+      ],
+      "image": "images/mito-komon-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "osaka-castle-1",
+      "title": "lazing around at ōsaka castle",
+      "prefecture": "osaka",
+      "region": "kansai",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the historic **ōsaka castle** (大坂城), a symbol of power and heritage in the heart of **ōsaka**. the site is world-renowned for its impressive architecture, green-tiled roofs, and golden ornaments.",
+        "the design features rilakkuma sitting and holding a single traditional white folding fan (**sensu**). kiiroitori is by his side, playfully holding two fans as if performing a traditional dance. the background art showcases the grand **ōsaka castle** surrounded by illustrations of **takoyaki**, which is **ōsaka**’s most iconic street food."
+      ],
+      "image": "images/osaka-castle-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "airplane-1",
+      "title": "lazing around at airplane",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the joy of air travel across japan, featuring a theme exclusive to domestic **airport shops**. it highlights the connection between major cities and the playful side of aviation culture.",
+        "the design features rilakkuma sitting atop a bright **yellow airplane** that has a large orange “r” on its tail fin. he is wearing a blue pilot’s cap, ready for takeoff. kiiroitori accompanies him, also wearing a matching pilot’s hat and playfully clinging to the plane’s wing. the background art depicts a **clear blue sky** filled with fluffy white clouds and another pink airplane flying in the distance. it captures the lighthearted and adventurous spirit of a journey through the **skies**."
+      ],
+      "image": "images/airplane-1.png",
       "image_source": "",
       "image_credit": ""
     }
