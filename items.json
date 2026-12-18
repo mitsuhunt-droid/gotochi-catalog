@@ -2470,6 +2470,57 @@
       "image": "images/nagoya-castle-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "mount-fuji-2",
+      "title": "lazing around at mount fuji #2",
+      "prefecture": "yamanashi",
+      "region": "chubu",
+      "item": "scenery",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **mount fuji** (富士山), japan’s highest mountain at 3,776 meters and its most iconic symbol. rising between **yamanashi** and shizuoka prefectures, the sacred volcano was registered as a unesco world cultural heritage site in 2013 and has inspired pilgrims, poets and artists for centuries.",
+        "the design features rilakkuma peeking out from the snowy summit of a little blue **mount fuji** marked “**mt. fuji**,” while kiiroitori floats beside him on a fluffy white cloud. the background art shows the mountain rising above a sea of clouds under a bright blue sky."
+      ],
+      "image": "images/mount-fuji-2.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "apple-1",
+      "title": "lazing around with apple",
+      "prefecture": "nagano",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **apples** (りんご) of **nagano** prefecture, one of japan’s leading apple-growing regions, where cool nights and sunny mountain days give the fruit its crisp texture and sweet flavor.",
+        "the design features rilakkuma sitting and hugging a shiny red **apple**, while kiiroitori holds on to one of his own. the background art shows apple trees full of ripe fruit beneath the snowy peaks of the **japanese alps**."
+      ],
+      "image": "images/apple-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "onsen-manju-1",
+      "title": "lazing around with onsen manjū",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **onsen manjū** (温泉饅頭), the small steamed buns filled with sweet red bean paste that are sold in hot spring towns all over japan, often steamed using the natural heat of the springs.",
+        "the design features rilakkuma wearing a polka-dot towel on his head, ready for a relaxing soak, while holding a golden-brown **manjū**. kiiroitori joins him with a pink wash basin. the background art shows a hot spring inn with an “**onsen**” (温泉) sign and green mountains beyond the wooden fence."
+      ],
+      "image": "images/onsen-manju-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
