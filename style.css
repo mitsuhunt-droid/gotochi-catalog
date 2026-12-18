@@ -54,9 +54,9 @@ main{padding-top:150px}
 .entries{display:grid;grid-template-columns:repeat(auto-fill,280px);justify-content:center;
   column-gap:60px;row-gap:70px;max-width:1360px;margin:70px auto 60px;padding:0 20px}
 .posts{position:relative;width:280px;animation:fadein 1s}
-.post-photo{display:flex;justify-content:center;align-items:center;height:330px;cursor:pointer}
+.post-photo{display:flex;justify-content:center;align-items:center;height:265px;cursor:pointer}
 .post-photo img{display:block;max-width:100%;max-height:100%;width:auto;height:auto}
-.caption{margin-top:20px}
+.caption{margin-top:30px}
 .caption p{margin:0}
 .read_more{display:inline-block;margin-top:10px}
 
@@ -111,7 +111,7 @@ footer{text-align:center;margin:20px auto 80px;font-family:Consolas,monospace}
   main{padding-top:140px}
   .entries{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));column-gap:24px;row-gap:50px;margin-top:50px}
   .posts{width:auto}
-  .post-photo{height:260px}
+  .post-photo{height:210px}
   .dialog-close{position:absolute;top:30px;left:20px}
   #dialog-content{margin-top:90px}
 }
