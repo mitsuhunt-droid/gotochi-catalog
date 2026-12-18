@@ -2521,6 +2521,23 @@
       "image": "images/onsen-manju-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "fruit-parfait-1",
+      "title": "lazing around with fruit parfait",
+      "prefecture": "okayama",
+      "region": "chugoku",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **okayama** (岡山), known as the “fruit kingdom” of japan. thanks to its mild, sunny climate, the prefecture is famous for premium fruits such as **shimizu hakutō** white peaches and **muscat of alexandria** grapes, which star in its colorful **fruit parfaits**.",
+        "the design features rilakkuma hugging a tall **fruit parfait** topped with whipped cream, a cherry, grapes and fresh fruit, while kiiroitori carries a soft pink **white peach**. the background art is filled with parfait glasses, strawberries, kiwis and grapes, capturing the sweet and fruity spirit of **okayama**."
+      ],
+      "image": "images/fruit-parfait-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
