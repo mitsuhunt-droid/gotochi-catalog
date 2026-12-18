@@ -316,6 +316,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
     dialogContent.appendChild(captionBlock(item, "dialog-caption"));
 
+    // optional field: also_available: [{ "label": "blister pack", "id": "other-item-id" }]
+    const alsoList = Array.isArray(item.also_available) ? item.also_available : [];
+    const alsoLinks = alsoList
+      .map(a => [a.label || "", allItems.find(i => i.id === a.id)])
+      .filter(([, other]) => other);
+    if (alsoLinks.length) {
+      const quote = makeElement("blockquote", "also-available");
+      const line = makeElement("p");
+      line.append(document.createTextNode("⠀also available as "));
+      alsoLinks.forEach(([label, other], i) => {
+        if (i) line.append(document.createTextNode(" "));
+        const a = makeElement("a", "", `[ ${label || (other.type || []).join(" + ")} ]`);
+        a.href = "#";
+        a.addEventListener("click", e => { e.preventDefault(); openItem(other); });
+        line.appendChild(a);
+      });
+      line.append(document.createTextNode("⠀☆ ˚.⋆"));
+      quote.appendChild(line);
+      dialogContent.appendChild(quote);
+    }
+
     // description in 〝 〞 like the tumblr posts
     const paragraphs = Array.isArray(item.description) ? item.description : (item.description ? [item.description] : []);
     if (paragraphs.length) {
@@ -367,7 +388,7 @@ document.addEventListener("DOMContentLoaded", () => {
     tags.classList.add("dialog-tags");
     dialogContent.appendChild(tags);
 
-    dialog.showModal();
+    if (!dialog.open) dialog.showModal();
     dialog.scrollTop = 0;
     history.replaceState(null, "", "#" + encodeURIComponent(item.title));
   }

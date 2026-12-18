@@ -28,9 +28,9 @@ header{position:fixed;top:50px;z-index:200}
 .three{left:50%;transform:translateX(-50%);font-family:Consolas,monospace;text-align:center}
 a.t{color:#444;font-size:19px;white-space:nowrap}
 .one{left:50px;width:200px}
-.two{right:50px;width:220px;text-align:right}
+.two{right:50px;width:360px;text-align:right}
 a.nav{color:#444;border-bottom:1px solid #ccc;cursor:help}
-.panel{margin-top:15px;animation:fadein .4s}
+.panel{margin-top:15px;animation:fadein .4s;background:rgba(255,255,255,.97);padding:0 0 8px}
 .panel p{margin:0 0 6px}
 .two .panel{text-align:left}
 
@@ -92,6 +92,8 @@ blockquote{margin:10px 0 0 10px;padding:0 0 0 10px;border-left:1px solid #eee}
 blockquote p{margin:0 0 20px}
 blockquote p:last-child{margin-bottom:0}
 .dialog-where{margin-top:20px}
+.also-available{margin-top:10px}
+.also-available p{margin:0}
 .dialog-where p{margin:0}
 .dialog-credit{margin-top:20px;color:#aaa}
 .dialog-tags{margin-top:20px}
@@ -105,7 +107,7 @@ footer{text-align:center;margin:20px auto 80px;font-family:Consolas,monospace}
   .three{top:30px}
   .one,.two{top:75px}
   .one{left:20px;width:45%}
-  .two{right:20px;width:50%}
+  .two{right:20px;width:60%}
   main{padding-top:140px}
   .entries{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));column-gap:24px;row-gap:50px;margin-top:50px}
   .posts{width:auto}
