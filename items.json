@@ -2964,6 +2964,58 @@
       "image": "images/paris-korilakkuma.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "strawberry-hood-korilakkuma",
+      "title": "korilakkuma with strawberry basket",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this mascot holder belongs to a sweet **strawberry** theme, with korilakkuma dressed up for a day of berry picking among pink skies, white blossoms and bright red strawberries.",
+        "the design features korilakkuma wearing a red strawberry hood and holding a little woven basket filled with fresh **strawberries**. the card shows her in her strawberry hood with a red scarf, kiiroitori peeking out of a basket in his own strawberry hat, and rilakkuma holding a handful of berries."
+      ],
+      "image": "images/strawberry-hood-korilakkuma.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "cloud-rilakkuma",
+      "title": "rilakkuma on a cloud",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "description": [
+        "this mascot holder belongs to a dreamy **sky** theme, where the characters float lazily among fluffy white clouds and little cloud-shaped fish swimming across a bright blue sky.",
+        "the design features rilakkuma lying on a soft white **cloud** while holding kiiroitori close. the card shows him dangling from the clouds as if he were fishing in the sky, asking “**tsuremasu ka?**” (つれますかー), “are they biting?”"
+      ],
+      "image": "images/cloud-rilakkuma.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "komedawara-carded",
+      "title": "lazing around with rice bales",
+      "prefecture": "niigata",
+      "region": "chubu",
+      "item": "food",
+      "subcategory": "dish",
+      "type": [
+        "carded strap"
+      ],
+      "description": [
+        "this compact version features the **komedawara** (米俵), traditional straw bales of rice from **niigata** prefecture, japan’s most famous rice-growing region and the home of the prized **koshihikari** variety.",
+        "the design focuses on rilakkuma in a straw hat holding a freshly made **onigiri** while sitting on a pile of rice bales marked “**niigata**” (新潟), capturing the harvest pride of niigata’s rice fields in a portable format."
+      ],
+      "image": "images/komedawara-carded.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
