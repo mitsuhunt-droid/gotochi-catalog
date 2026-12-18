@@ -951,8 +951,8 @@
   "image_credit": ""
 },
     {
-  "id": "momiji-manju",
-  "title": "Lazing around with Momiji Manju",
+  "id": "momiji-manju-3",
+  "title": "Lazing around with Momiji Manju #3",
   "prefecture": "hiroshima",
   "region": "chugoku",
   "item": "food",
@@ -964,7 +964,25 @@
     "**Rilakkuma** is sitting on top of a small box containing two brown Momiji Manju cakes. The cakes are arranged side by side, with their textured surfaces visible inside the container.",
     "The miniature box features a decorative label with maple leaf motifs, completing the charm's representation of this local Hiroshima specialty."
   ],
-  "image": "images/momiji-manju.png",
+  "image": "images/momiji-manju-3.png",
+  "image_source": "",
+  "image_credit": ""
+},
+    {
+  "id": "yatai",
+  "title": "Lazing around at a yatai",
+  "prefecture": "fukushima",
+  "region": "tohoku",
+  "item": "item",
+  "type": [
+    "blister pack"
+  ],
+  "description": [
+    "A **yatai** is a small street food stall commonly found in Japan, where visitors can enjoy local dishes and snacks. These stalls are often associated with lively evening streets and traditional festival settings.",
+    "**Rilakkuma** is shown lying on a wooden bench, wearing a white head towel. Beside him is a red paper lantern, while **Kiiroitori** is perched above it.",
+    "The backing card depicts a nighttime street scene, with a crescent moon and colorful lights in the background. At the bottom, an illustrated food stall completes the setting, with Rilakkuma and Korilakkuma shown enjoying a meal."
+  ],
+  "image": "images/yatai.png",
   "image_source": "",
   "image_credit": ""
 }
