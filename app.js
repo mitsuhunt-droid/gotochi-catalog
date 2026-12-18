@@ -218,6 +218,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (region) list.push([regionLabels[region] || region, () => setSearch(region)]);
     (Array.isArray(item.type) ? item.type : []).forEach(t =>
       list.push([t, () => setFilter(typeFilter, t)]));
+    if (item.edition) list.push([item.edition, () => setEdition(item.edition)]);
 
     list.forEach(([label, action]) => {
       const a = makeElement("a", "", `#${label}`);
@@ -238,7 +239,17 @@ document.addEventListener("DOMContentLoaded", () => {
     afterTagClick();
   }
 
+  // exact edition filter (#anniversary…)
+  let activeEdition = "";
+
+  function setEdition(edition) {
+    resetFilters();
+    activeEdition = edition;
+    afterTagClick();
+  }
+
   function resetFilters() {
+    activeEdition = "";
     activeSubcategory = "";
     search.value = "";
     prefectureFilter.value = "";
@@ -423,6 +434,7 @@ document.addEventListener("DOMContentLoaded", () => {
         item.region,
         item.item,
         item.subcategory,
+        item.edition,
         ...(item.type || []),
         ...(Array.isArray(item.description) ? item.description : [item.description || ""])
       ].join(" ").replace(/\*\*/g, ""));
@@ -432,12 +444,14 @@ document.addEventListener("DOMContentLoaded", () => {
       const matchesItem = !selectedItem || item.item === selectedItem;
       const matchesType = !selectedType || (item.type || []).includes(selectedType);
       const matchesSub = !activeSubcategory || item.subcategory === activeSubcategory;
+      const matchesEdition = !activeEdition || item.edition === activeEdition;
 
       return matchesSearch &&
         matchesPrefecture &&
         matchesItem &&
         matchesType &&
-        matchesSub;
+        matchesSub &&
+        matchesEdition;
     });
 
     renderItems(filtered);
@@ -449,7 +463,8 @@ document.addEventListener("DOMContentLoaded", () => {
     grid.replaceChildren();
 
     resultCount.textContent =
-      `${items.length} gotochi` + (activeSubcategory ? ` · #${activeSubcategory}` : "");
+      `${items.length} gotochi` + (activeSubcategory ? ` · #${activeSubcategory}` : "") +
+      (activeEdition ? ` · #${activeEdition}` : "");
 
     emptyState.hidden = items.length !== 0;
 

@@ -2765,6 +2765,42 @@
       "image": "images/tanabata-carded.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "anniversary-3rd",
+      "title": "rilakkuma 3rd anniversary",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "carded strap"
+      ],
+      "edition": "anniversary",
+      "description": [
+        "this piece celebrates rilakkuma’s **3rd anniversary**. since his debut in 2003, the lazy bear from san-x has become one of japan’s most beloved characters, and this special mascot strap was released to mark three years of relaxing together.",
+        "the design features rilakkuma wearing a blue party hat while hugging a skewer of fluffy white **dango**, hanging next to a red bear-shaped leather tag with a sparkly “**3**.” the card shows a little birthday party, with rilakkuma enjoying a giant omurice topped with a “3” and kiiroitori raising a glass."
+      ],
+      "image": "images/anniversary-3rd.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "anniversary-5th",
+      "title": "korilakkuma 5th anniversary",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "carded strap"
+      ],
+      "edition": "anniversary",
+      "description": [
+        "this piece celebrates rilakkuma’s **5th anniversary**, a royal-themed collection in which the characters wear golden crowns and capes to mark five years since rilakkuma’s debut.",
+        "the design features korilakkuma as a little princess, wearing a golden crown and a pink cape while hugging a tiny penguin. she hangs beside a purple bear-shaped leather tag and a golden crown charm engraved with the rilakkuma logo. the card shows rilakkuma and kiiroitori wearing crowns too, with a big “**5**” for the celebration."
+      ],
+      "image": "images/anniversary-5th.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
