@@ -1082,6 +1082,23 @@
       "image": "images/gyoza-2.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "gassho-zukuri-1",
+      "title": "lazing around with gasshō-zukuri",
+      "prefecture": "gifu",
+      "region": "chubu",
+      "item": "structure",
+      "type": [
+        "split ring"
+      ],
+      "description": [
+        "this piece celebrates **gasshō-zukuri** (合掌造り), the traditional farmhouses of the **hida** region in **gifu** prefecture. named for their steep thatched roofs that resemble hands joined in prayer, these houses were built to withstand heavy winter snow, and the villages of **shirakawa-gō** are a unesco world heritage site.",
+        "the design features rilakkuma hugging a miniature **gasshō-zukuri** house with its tall golden thatched roof and dark wooden walls. the card shows the same farmhouse beside rilakkuma holding a grilled fish skewer, with kiiroitori perched on his head."
+      ],
+      "image": "images/gassho-zukuri-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
