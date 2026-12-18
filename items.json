@@ -1752,6 +1752,29 @@
       "image": "images/korilakkuma-strawberry.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "apple-2",
+      "title": "lazing around with apple #2",
+      "prefecture": "nagano",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "also_available": [
+        {
+          "label": "korilakkuma version",
+          "id": "korilakkuma-apple"
+        }
+      ],
+      "description": [
+        "this piece celebrates the **shinshu ringo** (信州りんご), or shinshu apple, from **nagano** prefecture. as one of japan’s top apple-producing regions, **nagano** is famous for its crisp, sweet, and honey-filled varieties like the “fuji” and “shinanosweet,” which thrive in the area’s high altitude and sunny climate.",
+        "the design features rilakkuma hugging a large, bright red apple that has “**shinshu**” (信州) written on its side, accented with a small white apple blossom. kiiroitori is tucked inside a half-cut apple right next to him. the background art illustrates an abundant apple orchard with ripe fruit hanging from the branches, set against the majestic backdrop of the **japanese alps**, capturing the harvest charm of the **nagano** countryside."
+      ],
+      "image": "images/apple-2.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
