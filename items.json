@@ -1496,6 +1496,23 @@
       "image": "images/pudding-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "shizuoka-strawberry-1",
+      "title": "lazing around with shizuoka strawberry",
+      "prefecture": "shizuoka",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this edition features the **shizuoka ichigo** (静岡いちご), or shizuoka strawberry. **shizuoka** is renowned as one of japan’s top strawberry-producing regions, famous for premium varieties like the “akihime” and “benihoppe,” which are prized for their large size, deep red color, and perfect balance of sweetness and acidity.",
+        "the design showcases rilakkuma hugging a giant pink strawberry that has “**shizuoka**” (静岡) written on it, while kiiroitori clings to a smaller berry right behind him. the background art illustrates a scenic view of **mount fuji** over lush fields, representing the unique coastal greenhouses and mountainous landscape where these high-quality fruits are cultivated."
+      ],
+      "image": "images/shizuoka-strawberry-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
