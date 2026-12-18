@@ -1547,6 +1547,91 @@
       "image": "images/peach-yamanashi-1.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "ramen-1",
+      "title": "lazing around with ramen",
+      "prefecture": "hokkaido",
+      "region": "hokkaido",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **hokkaidō ramen** (北海道ラーメン), a world-famous culinary staple from japan’s northernmost prefecture. it highlights the region’s rich **noodle culture,** specifically its hearty bowls of ramen that are celebrated for their diverse local flavors and high-quality ingredients sourced from the island’s vast landscape.",
+        "the design features rilakkuma sitting comfortably while holding a small, detailed **bowl of ramen**. the bowl is filled with noodles and topped with classic ingredients, looking like a warm and savory local meal. the background art depicts a large, steaming bowl of ramen served with chopsticks against a warm orange backdrop, beautifully capturing the comforting and savory soul of this **regional dish.**"
+      ],
+      "image": "images/ramen-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "natto-1",
+      "title": "lazing around with nattō",
+      "prefecture": "ibaraki",
+      "region": "kanto",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **nattō** (納豆), a regional staple and the most famous specialty of **ibaraki** prefecture. it highlights this traditional fermented soybean dish, which is a beloved part of japanese breakfast culture and is often associated with the city of **mito**, where it has been produced for centuries.",
+        "the design features rilakkuma sitting comfortably while holding a **traditional straw bundle (wara-nattō)** filled with fermented soybeans. he looks ready to enjoy the local treat, clutching the bundle with both paws. the background art depicts a traditional dining scene with a cup of **green tea** and a bowl of **nattō** **over rice**, featuring steam rising against a warm orange backdrop. the design beautifully captures the homely and nutritious essence of this famous regional delicacy."
+      ],
+      "image": "images/natto-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "castella-1",
+      "title": "lazing around with castella",
+      "prefecture": "nagasaki",
+      "region": "kyushu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **castella** (カステラ), a popular japanese sponge cake that is a signature specialty of **nagasaki**. it highlights this beloved treat, which was originally introduced by portuguese merchants in the 16th century and has since become a symbol of the city’s unique international history and culinary fusion.",
+        "the design features rilakkuma wearing a purple hat and peeking out from behind a large, yellow slice of **castella cake** that has **“nagasaki”** printed on the front. kiiroitori accompanies him, dressed in a matching purple hat and perched on top of another slice of the dark-topped sponge cake. the background art on the card depicts a scenic view of **nagasaki harbor**, featuring traditional sailing ships on blue waters under a clear sky."
+      ],
+      "image": "images/castella-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "sweet-potato-1",
+      "title": "lazing around with sweet potato",
+      "prefecture": "kagoshima",
+      "region": "kyushu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates the **sweet potato** (サツマイモ), a regional staple and the pride of **kagoshima** prefecture. it highlights this nutritious and beloved vegetable, which flourishes in the volcanic soil of the region and is celebrated throughout japan for its natural sweetness and vibrant purple skin.",
+        "the design features rilakkuma sitting comfortably while holding a large, whole purple **sweet potato**. the background art depicts the iconic **sakurajima** (桜島) volcano, the symbol of **kagoshima**, looming over the blue waters of the bay. several purple **sweet potatoes** are shown floating in the sky against a soft pink backdrop, emphasizing the region’s most famous agricultural product."
+      ],
+      "image": "images/sweet-potato-1.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "tenmusu-1",
+      "title": "lazing around with tenmusu",
+      "prefecture": "aichi",
+      "region": "chubu",
+      "item": "food",
+      "type": [
+        "blister pack"
+      ],
+      "description": [
+        "this piece celebrates **tenmusu** (天むす), a regional specialty from **nagoya** consisting of a rice ball filled with a small shrimp tempura. it highlights this beloved staple of **aichi** prefecture’s local gastronomy, known for its unique and savory flavor.",
+        "the design features rilakkuma hugging a large **shrimp tempura** onigiri. the dark seaweed wrap of the rice ball has **“nagoya”** (名古屋) written on it in red characters. kiiroitori accompanies him, perched on top of the golden-fried shrimp tail, looking like a little garnish. the background art depicts the majestic **nagoya castle** with its iconic green roofs, set against a soft yellow sky. it also features a vertical banner that reads **“nagoya meibutsu”** (名古屋名物), meaning “nagoya famous product.”"
+      ],
+      "image": "images/tenmusu-1.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
