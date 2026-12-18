@@ -2918,6 +2918,52 @@
       "image": "images/yofukashi-korilakkuma.png",
       "image_source": "",
       "image_credit": ""
+    },
+    {
+      "id": "paris-rilakkuma",
+      "title": "rilakkuma in paris",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "also_available": [
+        {
+          "label": "korilakkuma version",
+          "id": "paris-korilakkuma"
+        }
+      ],
+      "description": [
+        "this mascot holder belongs to the **bon voyage rilakkuma** theme, a dreamy trip to **paris** full of berets, striped shirts and delicious french food. it’s not tied to a japanese prefecture, but to the characters’ imaginary vacation abroad.",
+        "the design features rilakkuma in a blue beret and a blue and white striped shirt, holding a crispy **baguette**. the card looks like an airmail envelope, with the eiffel tower in the background, red and blue balloons, a “bon voyage” postmark, and kiiroitori in a beret carrying a suitcase and a camera."
+      ],
+      "image": "images/paris-rilakkuma.png",
+      "image_source": "",
+      "image_credit": ""
+    },
+    {
+      "id": "paris-korilakkuma",
+      "title": "korilakkuma in paris",
+      "prefecture": "non-limited",
+      "region": "",
+      "item": "item",
+      "type": [
+        "lobster claw"
+      ],
+      "also_available": [
+        {
+          "label": "rilakkuma version",
+          "id": "paris-rilakkuma"
+        }
+      ],
+      "description": [
+        "this mascot holder belongs to the **bon voyage rilakkuma** theme, a dreamy trip to **paris**. the card reads “**yumeno paris ryokou ni yatte kimashita. kokoha oishii monoga ippai desu.**”, meaning “we came on our dream trip to paris. there are so many delicious things here.”",
+        "the design features korilakkuma in a red beret and a pink striped shirt, holding a swirly **lollipop**. the card, decorated like a french café awning, shows everyone peeking over a giant baguette sandwich, with kiiroitori in a red beret shouting “uwao!!”"
+      ],
+      "image": "images/paris-korilakkuma.png",
+      "image_source": "",
+      "image_credit": ""
     }
   ]
 }
